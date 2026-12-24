@@ -1,0 +1,80 @@
+---
+title: "About"
+description: "Ana Donate — clinical psychologist, postdoctoral researcher and educator"
+format:
+  html:
+    allow-html: true
+---
+
+```{=html}
+<div class="about-hero">
+  <div class="about-hero-main">
+    <p class="about-kicker">Clinical psychologist · Researcher · Educator</p>
+    <p class="about-lead">From São Paulo to Copenhagen.</p>
+    <p class="about-introduction">I am a clinical psychologist from Brazil and a postdoctoral researcher at the VIRTU Research Group, Psychiatric Center Copenhagen. My professional trajectory connects clinical practice, scientific research, teaching, and the application of scientific knowledge across different cultural and institutional contexts.</p>
+    <nav class="about-hero-cv" aria-label="Curriculum vitae">
+      <a class="about-action-secondary" href="files/Ana_Donate_CV_2026.pdf">Download full CV · PDF →</a>
+    </nav>
+  </div>
+  <div class="about-question">
+    <p class="about-question-label">A question that shaped my work</p>
+    <p>Why do people often understand what they need to change, yet struggle to change what happens in everyday life?</p>
+  </div>
+</div>
+
+<section class="about-origin">
+  <div class="about-origin-marker" aria-hidden="true"><i></i></div>
+  <div class="about-origin-copy">
+    <h2>From clinical practice to research</h2>
+    <p>My clinical training and work with adults taught me that psychological difficulties rarely occur in isolation. Rather than fitting neatly into categories, they often involve interconnected emotional, behavioural, and contextual processes.</p>
+    <p>I completed postgraduate training in cognitive behavioural therapy and have worked with evidence-informed, individualised psychological interventions. This clinical background continues to shape the questions I ask in research.</p>
+  </div>
+</section>
+
+<section class="about-development">
+  <header class="about-section-heading">
+    <h2>Academic training</h2>
+  </header>
+  <div class="about-development-grid">
+    <article class="about-development-item about-development-blue">
+      <p class="about-development-place">2010–2015 · Psychology</p>
+      <h3>Universidade Presbiteriana Mackenzie</h3>
+      <p>Bachelor's degree in Psychology, Brazil. Early research in social and cognitive neuroscience.</p>
+    </article>
+    <article class="about-development-item about-development-pink">
+      <p class="about-development-place">2019–2021 · MSc in Psychobiology</p>
+      <h3>Universidade Federal de São Paulo</h3>
+      <p>Clinical research on substance use, impulsivity, and mindfulness-based relapse prevention.</p>
+    </article>
+    <article class="about-development-item about-development-red">
+      <p class="about-development-place">2023–2026 · PhD</p>
+      <h3>Aarhus University</h3>
+      <p>Psychology and Behavioural Sciences. Doctoral research at the Centre for Alcohol and Drug Research, with a visiting research stay at Erasmus University Rotterdam (2024–2025).</p>
+    </article>
+  </div>
+</section>
+
+<section class="about-premise">
+  <p class="about-premise-label">A principle connecting my work</p>
+  <p class="about-premise-text">Psychology should be methodologically responsible, clinically useful, and attentive to the contexts in which people live.</p>
+</section>
+
+<div class="about-approach">
+  <div class="about-approach-main">
+    <h2>Teaching, academic service, and society</h2>
+    <p>I have taught psychological interventions, substance use, research methods, and statistics at different levels of academic and professional training in Brazil and Denmark.</p>
+    <p>My academic service includes mentoring early-career researchers and contributing to evidence-informed substance-use prevention initiatives through the Research Committee for Prevention (CRIA CIÊNCIA) in Brazil. I value research that can inform public policy, professional training, and mental health practice while remaining attentive to social and cultural contexts.</p>
+  </div>
+  <div class="about-measurement">
+    <p class="about-measurement-label">Beyond the formal CV</p>
+    <p>I am interested in making scientific methods more accessible and in creating space for conversations about uncertainty, training, and the realities of academic life.</p>
+    <a href="between-papers.html">Between Papers →</a>
+  </div>
+</div>
+
+<nav class="about-actions" aria-label="Learn more">
+  <a class="about-action-primary" href="files/Ana_Donate_CV_2026.pdf">Download CV · PDF →</a>
+  <a class="about-action-secondary" href="research.html">Explore my research →</a>
+  <a class="about-action-text" href="contact.html">Contact →</a>
+</nav>
+```

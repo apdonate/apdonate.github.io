@@ -1,0 +1,54 @@
+axes:
+  - id: "affect"
+    number: "01"
+    accent: "blue"
+    title:
+      en: "Affect and emotion regulation"
+      pt: "Afeto e regulação emocional"
+    summary:
+      en: "How emotional states emerge, fluctuate, and relate to behaviour across time and contexts."
+      pt: "Como estados emocionais surgem, variam e se relacionam ao comportamento ao longo do tempo e em diferentes contextos."
+
+  - id: "self-regulation"
+    number: "02"
+    accent: "pink"
+    title:
+      en: "Self-regulation in daily life"
+      pt: "Autorregulação na vida cotidiana"
+    summary:
+      en: "How people regulate emotions, thoughts, and actions in real-world situations."
+      pt: "Como as pessoas regulam emoções, pensamentos e ações em situações da vida real."
+
+  - id: "change"
+    number: "03"
+    accent: "red"
+    title:
+      en: "Psychological change and clinical relevance"
+      pt: "Mudança psicológica e relevância clínica"
+    summary:
+      en: "How psychological processes persist or change, and what these dynamics mean for clinical practice."
+      pt: "Como processos psicológicos se mantêm ou mudam e o que essas dinâmicas significam para a prática clínica."
+
+contexts:
+  - "Cannabis and other substance use"
+  - "Sleep and mental health"
+  - "Everyday affective processes"
+  - "Psychosis and daily functioning"
+  - "Psychological intervention evaluation"
+
+methods:
+  - id: "esm"
+    title: "Experience sampling"
+    summary: "Capturing affect, behaviour, and context repeatedly in everyday life."
+  - id: "multilevel"
+    title: "Longitudinal modelling"
+    summary: "Studying within-person processes and change over time."
+  - id: "psychometrics"
+    title: "Psychometrics"
+    summary: "Building and evaluating reliable psychological measures."
+  - id: "health-economics"
+    title: "Health-economic evaluation"
+    summary: "Evaluating costs and health outcomes of psychological interventions."
+  - id: "reproducibility"
+    title: "Reproducible research"
+    summary: "Transparent quantitative workflows and reporting in R."

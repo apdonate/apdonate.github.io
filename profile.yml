@@ -1,0 +1,47 @@
+name:
+  public: "Ana Donate"
+  full: "Ana Paula Gonçalves Donate"
+
+professional_description:
+  en: "Psychologist and researcher"
+  pt: "Psicóloga e pesquisadora"
+
+current_position:
+  title:
+    en: "Postdoctoral Researcher"
+    pt: "Pesquisadora de pós-doutorado"
+  institution: "VIRTU Research Group · Psychiatric Center Copenhagen"
+
+affiliations:
+  - role:
+      en: "Postdoctoral Researcher"
+      pt: "Pesquisadora de pós-doutorado"
+    institution: "VIRTU Research Group · Psychiatric Center Copenhagen"
+  - role:
+      en: "Research Collaborator"
+      pt: "Colaboradora de pesquisa"
+    institution: "Centre for Alcohol and Drug Research · Aarhus University"
+  - role:
+      en: "Affiliated Researcher"
+      pt: "Pesquisadora associada"
+    institution: "UNIFESP"
+
+location:
+  city: "København"
+  country:
+    en: "Denmark"
+    pt: "Dinamarca"
+  display: "København, Danmark"
+
+email:
+  display: "pauladonate [at] gmail.com"
+
+hero:
+  title:
+    en: "Affect, self-regulation, and processes of change in everyday life."
+    pt: "Afeto, autorregulação e processo de mudança na vida cotidiana."
+  summary:
+    en: "I study how affect, motivation, self-regulation, and behaviour unfold in everyday life, and how these processes relate to mental health. My work spans substance use, psychosis, and the evaluation of psychological interventions."
+    pt: "Investigo como o afeto, a motivação, a autorregulação e o comportamento se desenvolvem na vida cotidiana e como esses processos se relacionam à saúde mental. Minha pesquisa abrange o uso de substâncias, a psicose e a avaliação de intervenções psicológicas."
+
+photo: "images/Myself_Defense.webp"

@@ -1,0 +1,135 @@
+---
+title: "Research"
+description: "Affect, self-regulation, psychosis, substance use, and intervention evaluation"
+---
+
+::: {.research-intro}
+
+<p class="research-lead">
+How do psychological processes unfold—and change—in everyday life?
+</p>
+
+My long-term research agenda brings clinical psychology, intensive longitudinal methods, and psychological measurement together to understand how mental health difficulties persist or change in everyday life. A central question is how to distinguish what varies between people from what changes within them, and how this distinction can inform assessment and interventions.
+
+:::
+
+::: {.research-model}
+
+<h2 class="research-section-label">My research agenda</h2>
+
+:::: {.research-model-flow}
+
+::::: {.model-node}
+
+<span class="model-shape model-square"></span>
+
+<p class="model-stage">Starting point</p>
+
+### Vulnerabilities
+
+What differs between people?
+
+<p>Emotion regulation, impulsivity, motives, and prior experiences.</p>
+
+:::::
+
+<div class="model-arrow">→</div>
+
+::::: {.model-node}
+
+<span class="model-shape model-circle"></span>
+
+<p class="model-stage">In daily life</p>
+
+### Daily-life processes
+
+What happens within people?
+
+<p>Affect, motivation, context, behaviour, and self-regulation over time.</p>
+
+:::::
+
+<div class="model-arrow">→</div>
+
+::::: {.model-node}
+
+<span class="model-shape model-triangle"></span>
+
+<p class="model-stage">Over time</p>
+
+### Outcomes and change
+
+Why does it matter?
+
+<p>Sleep, mental health, functioning, and responses to interventions.</p>
+
+:::::
+
+::::
+
+The arrows organize three complementary research questions; they do not imply a single or established causal pathway. My aim is to develop more context-sensitive approaches to measurement, understanding individual variability, and evaluating clinical and functional change.
+
+:::
+
+::: {.research-methods-summary}
+
+## Methodological expertise
+
+<div class="research-methods-compact">
+
+<div>
+<h3>Daily-life dynamics</h3>
+<p>Experience sampling (ESM/EMA), intensive longitudinal designs, multilevel and within-person modelling.</p>
+</div>
+
+<div>
+<h3>Measurement</h3>
+<p>Psychometrics, cross-cultural adaptation, and assessment of psychological constructs.</p>
+</div>
+
+<div>
+<h3>Intervention evaluation</h3>
+<p>Clinical trials, longitudinal outcomes, and reproducible analytical workflows in R, with a growing focus on health-economic evaluation.</p>
+</div>
+
+</div>
+
+:::
+
+```{=html}
+<section class="research-project-section" id="projects" aria-labelledby="current-research-heading">
+  <h2 id="current-research-heading">Current projects and collaborations</h2>
+  <div class="research-projects-list">
+    <article class="research-project-entry accent-pink" id="daily-life-and-schizophrenia">
+      <h3>ENGAGE · Daily life and psychosis</h3>
+      <p class="research-project-meta">Postdoctoral Researcher · VIRTU Research Group, Psychiatric Center Copenhagen</p>
+      <p>Experience sampling research on the relationships between motivation, everyday activities, affect, social context, and daily functioning in people with psychosis.</p>
+    </article>
+    <article class="research-project-entry accent-blue" id="challenge-avatar-therapy">
+      <h3>CHALLENGE · Avatar therapy</h3>
+      <p class="research-project-meta">Postdoctoral Researcher · VIRTU Research Group, Psychiatric Center Copenhagen</p>
+      <p>Evaluation of avatar-based virtual reality therapy for persistent auditory verbal hallucinations, with a focus on clinical and functional outcomes, health-economic evaluation, and longer-term follow-up.</p>
+    </article>
+    <article class="research-project-entry accent-red" id="cannabis-use-in-daily-life">
+      <h3>Cannabis use in daily life</h3>
+      <p class="research-project-meta">Doctoral research (2023–2026) · Research collaborator, Centre for Alcohol and Drug Research, Aarhus University</p>
+      <p>Doctoral research and ongoing collaborations on cannabis use, affect, emotion regulation, sleep, and mental health, integrating between-person and intensive longitudinal approaches.</p>
+      <a href="publications.html">Related publications →</a>
+    </article>
+  </div>
+  <h2 class="earlier-research-heading">Earlier research</h2>
+  <div class="research-methods-compact earlier-research">
+    <article id="substance-use-impulsivity-and-mindfulness-meditation">
+      <h3>Substance use, impulsivity, and mindfulness</h3>
+      <p class="research-project-meta">NEPSIS · Universidade Federal de São Paulo</p>
+      <p>Mindfulness-based relapse prevention and impulsivity in people receiving treatment for substance-use disorders.</p>
+    </article>
+    <article id="social-exclusion-and-affective-responses">
+      <h3>Social exclusion and affective responses</h3>
+      <p class="research-project-meta">Universidade Presbiteriana Mackenzie</p>
+      <p>Experimental research on ostracism, social threat, and affective and self-regulatory responses.</p>
+    </article>
+  </div>
+  <p class="research-projects-end"><a href="publications.html">View publications →</a></p>
+</section>
+```

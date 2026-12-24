@@ -1,0 +1,134 @@
+---
+title: ""
+page-layout: full
+title-block: false
+description: "Clinical psychology, everyday-life processes, and mental health research"
+image: images/Myself_Defense.webp
+---
+
+::: {.hero}
+
+:::: {.grid .hero-grid}
+
+::: {.g-col-7}
+
+<p class="hero-name">Ana Donate · Clinical psychologist · Postdoctoral researcher</p>
+
+# Understanding psychological processes and change in everyday life.
+
+I study how emotions, motivation, and behaviour vary within and between people, and what these patterns mean for mental health and psychological interventions. I am a clinical psychologist and postdoctoral researcher at the VIRTU Research Group, Psychiatric Center Copenhagen.
+
+
+::: {.hero-actions}
+[See my research](research.qmd){.btn .btn-primary}
+[About me](about.qmd){.btn .btn-outline}
+:::
+
+:::
+
+::: {.g-col-5}
+
+![](images/Myself_Defense.webp){.hero-photo alt="Portrait of Ana Donate"}
+
+:::
+
+::::
+
+:::
+
+::: {.home-projects}
+
+:::: {.section-heading-row}
+
+## Current research
+
+[Explore research →](research.qmd){.section-link}
+
+::::
+
+:::: {.home-project-grid .home-two-projects}
+
+::::: {.home-project .home-project-pink}
+
+### ENGAGE · Daily life and psychosis
+
+Experience sampling, motivation, and everyday functioning.
+
+[View project →](research.qmd#daily-life-and-schizophrenia){.home-project-link}
+
+:::::
+
+::::: {.home-project .home-project-blue}
+
+### CHALLENGE · Avatar therapy
+
+Psychological interventions, clinical outcomes, and health economics.
+
+[View project →](research.qmd#challenge-avatar-therapy){.home-project-link}
+
+:::::
+
+::::
+
+:::
+
+::: {.selected-publications}
+
+:::: {.section-heading-row}
+
+## Recent publications
+
+[View all publications →](publications.qmd){.section-link}
+
+::::
+
+:::: {.publication-list}
+
+::::: {.publication-row}
+
+:::::: {.publication-year}
+2026
+::::::
+
+:::::: {.publication-main}
+**Cannabis use, affect and emotion regulation in daily life: A 3-week experience sampling method study in people who smoke cannabis almost daily**  
+*Addiction*
+::::::
+
+:::::: {.publication-links}
+[DOI →](https://doi.org/10.1111/add.70525){.publication-link}
+::::::
+
+:::::
+
+::::: {.publication-row}
+
+:::::: {.publication-year}
+2026
+::::::
+
+:::::: {.publication-main}
+**Beyond cannabis use severity: Associations of cannabis product type with sleep quality and mental health**  
+*Psychopharmacology*
+::::::
+
+:::::: {.publication-links}
+[DOI →](https://doi.org/10.1007/s00213-026-07103-x){.publication-link}
+::::::
+
+:::::
+
+::::
+
+:::
+
+```{=html}
+<section class="home-newsletter" aria-labelledby="home-newsletter-title">
+  <div>
+    <h2 id="home-newsletter-title">Between Papers.</h2>
+    <p>Notes on research, academic life, and becoming a scientist.</p>
+    <a class="newsletter-light-link" href="between-papers.html">Explore the newsletter →</a>
+  </div>
+  <p class="home-newsletter-language">English · Português</p>
+</section>
+```

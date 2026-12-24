@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+  resources:
+    - assets/**
+    - images/**
+    - files/**
+
+website:
+  title: "Ana Donate"
+  description: "Clinical psychologist and postdoctoral researcher in mental health, everyday-life processes, and intervention evaluation."
+  navbar:
+    title: false
+    logo: assets/brand/logos/apd-psicologia-black-nav.webp
+    logo-alt: "Ana Donate — Psychologist and researcher"
+    logo-href: index.qmd
+    background: light
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: between-papers.qmd
+        text: Between Papers
+      - href: contact.qmd
+        text: Contact
+  page-footer:
+    left: "© Ana Donate"
+    right: "Psychology · Research · Clinical Practice"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
