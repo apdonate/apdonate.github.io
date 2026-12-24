@@ -1,0 +1,19 @@
+:::: {.full-publication-list}
+
+::::: {.full-publication-row}
+
+:::::: {.full-publication-year}
+2016
+::::::
+
+:::::: {.full-publication-main}
+Gonçalves Donate, A. P. Feridas que não sangram: Neurociência aplicada à vida cotidiana. In *Neurociências e psicologia aplicada*. Hogrefe.
+::::::
+
+:::::: {.full-publication-links}
+[Record →](https://pure.au.dk/portal/en/publications/feridas-que-n%C3%A3o-sangram-neurociencia-aplicada-a-vida-cotidiana/)
+::::::
+
+:::::
+
+::::

@@ -6,9 +6,8 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Between Papers — notes on science, research, and academic life by Ana Paula Donate, PhD">
 
-<title>Between Papers – Ana Donate</title>
+<title>&amp; between papers – Ana Donate</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -115,6 +114,20 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Contact</span></a>
   </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">EN</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index-pt.html"> 
+<span class="menu-text">PT</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index-es.html"> 
+<span class="menu-text">ES</span></a>
+  </li>  
+</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
@@ -131,14 +144,9 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Between Papers</h1>
+<h1 class="title">&amp; between papers</h1>
 </div>
 
-<div>
-  <div class="description">
-    Between Papers — notes on science, research, and academic life by Ana Paula Donate, PhD
-  </div>
-</div>
 
 
 <div class="quarto-title-meta">
@@ -153,41 +161,104 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section class="newsletter-hero" aria-labelledby="newsletter-title">
-  <p class="newsletter-byline">By Ana Paula Donate, PhD</p>
-  <h1 id="newsletter-title">Between Papers.</h1>
-  <p class="newsletter-subtitle">On science, research, and the human side of academic life.</p>
-  <nav aria-label="Language" class="newsletter-language">
-    <a href="#english">English</a>
-    <a href="#portugues" lang="pt-BR">Português</a>
-  </nav>
-</section>
-<section id="english" class="newsletter-section" lang="en" aria-labelledby="english-heading">
-  <h2 id="english-heading" class="anchored">Notes on becoming a researcher</h2>
-  <p>Between Papers is a newsletter for students and early-career researchers in psychology and health sciences. It is a space to think through scientific methods, academic writing, uncertainty, and the everyday experience of building a research career.</p>
-  <div class="newsletter-topics">
-    <span>Methods, statistics, and writing</span>
-    <span>Academic careers and opportunities</span>
-    <span>Identity, wellbeing, and academic life</span>
-    <span>Readings and research resources</span>
-  </div>
-  <p class="newsletter-launch">Launch and subscription details will be announced here.</p>
-</section>
-<section id="portugues" class="newsletter-section" lang="pt-BR" aria-labelledby="portuguese-heading">
-  <h2 id="portuguese-heading" class="anchored">Notas sobre se tornar pesquisador</h2>
-  <p>A Between Papers é uma newsletter para estudantes e pesquisadores em início de carreira na Psicologia e nas ciências da saúde. Um espaço para pensar sobre métodos científicos, escrita acadêmica, incerteza e os desafios cotidianos de construir uma carreira em pesquisa.</p>
-  <div class="newsletter-topics">
-    <span>Metodologia, estatística e escrita</span>
-    <span>Carreira acadêmica e oportunidades</span>
-    <span>Identidade, bem-estar e vida acadêmica</span>
-    <span>Leituras e recursos para pesquisa</span>
-  </div>
-  <p class="newsletter-launch">As informações sobre o lançamento e as inscrições serão divulgadas aqui.</p>
-</section>
+<p><em>On science, research, and the human side of academic life.</em></p>
+<p><strong>By Ana Paula Donate, PhD</strong></p>
+<p>A newsletter about becoming and being a researcher — exploring scientific methods, academic writing, uncertainty, identity, and the everyday experience of academic life.</p>
+<p>Written for students, researchers, and anyone curious about psychological science and how knowledge is produced.</p>
+<section id="what-i-write-about" class="level2">
+<h2 class="anchored" data-anchor-id="what-i-write-about">What I write about</h2>
+<ul>
+<li>Research methods, statistics, and scientific writing</li>
+<li>Academic careers and international opportunities</li>
+<li>Psychological science and critical thinking</li>
+<li>Identity, wellbeing, and academic life</li>
+<li>Readings and research resources</li>
+</ul>
+<p><a href="https://substack.com/@andbetweenpapers" class="btn btn-primary">Read on Substack ↗</a></p>
 
 
+</section>
 
 </main> <!-- /main -->
+<script>
+(() => {
+  'use strict';
+  const pages = ['index','about','research','publications','between-papers','contact'];
+  const langs = ['en','pt','es'];
+  const labels = {
+    en: ['Home','About','Research','Publications','Between Papers','Contact'],
+    pt: ['Início','Sobre mim','Pesquisa','Publicações','Between Papers','Contato'],
+    es: ['Inicio','Sobre mí','Investigación','Publicaciones','Between Papers','Contacto']
+  };
+  const names = {en:'English',pt:'Português',es:'Español'};
+  const htmlLang = {en:'en',pt:'pt-BR',es:'es'};
+  const footer = {en:'Psychology · Research · Clinical Practice',pt:'Psicologia · Pesquisa · Prática clínica',es:'Psicología · Investigación · Práctica clínica'};
+  const ui = {
+    en: {language:'Website language',logo:'Ana Donate — Psychologist and researcher',record:'Record →',toggle:'Toggle navigation'},
+    pt: {language:'Idioma do site',logo:'Ana Donate — Psicóloga e pesquisadora',record:'Registro →',toggle:'Alternar navegação'},
+    es: {language:'Idioma del sitio',logo:'Ana Donate — Psicóloga e investigadora',record:'Registro →',toggle:'Alternar navegación'}
+  };
+  const fileFor = (page,lang) => page+(lang==='en'?'':'-'+lang)+'.html';
+  function parseFile(path) {
+    const last = path.split('/').pop() || 'index.html';
+    const match = last.match(/^(index|about|research|publications|between-papers|contact)(?:-(pt|es))?\.html$/);
+    return match ? {page:match[1],lang:match[2] || 'en'} : null;
+  }
+  const current = parseFile(location.pathname) || {page:'index',lang:'en'};
+  const {page,lang} = current;
+  document.documentElement.lang = htmlLang[lang];
+  const menu = document.querySelector('#navbarCollapse') || document.querySelector('.navbar-collapse');
+  const all = [...document.querySelectorAll('.navbar a.nav-link')];
+  const switches = all.filter(a => langs.includes(a.textContent.trim().toLowerCase()) && a.textContent.trim().length===2);
+  const switchList = switches[0]?.closest('ul');
+  if (switchList && switches.every(a => a.closest('ul')===switchList)) {
+    switchList.classList.add('apd-language-switcher');
+    switchList.setAttribute('aria-label',ui[lang].language);
+    const host = document.querySelector('.quarto-navbar-tools');
+    if (host) host.prepend(switchList);
+  }
+  for (const a of all) {
+    const code = a.textContent.trim().toLowerCase();
+    if (switches.includes(a)) {
+      const href = fileFor(page,code);
+      a.href=href;
+      a.hreflang=htmlLang[code];
+      a.lang=htmlLang[code];
+      a.title=names[code];
+      a.setAttribute('aria-label',names[code]);
+      a.classList.toggle('active',code===lang);
+      if (code===lang) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+      // Preserve stable deep links to research projects across languages.
+      a.addEventListener('click', () => {
+        if (/^#(?:projects|daily-life-and-schizophrenia|challenge-avatar-therapy|cannabis-use-in-daily-life|substance-use-impulsivity-and-mindfulness-meditation|social-exclusion-and-affective-responses)$/.test(location.hash)) a.href=href+location.hash;
+      });
+    } else {
+      let dest;
+      try {dest=parseFile(new URL(a.href,location.href).pathname);} catch {}
+      if (!dest) continue;
+      a.href=fileFor(dest.page,lang);
+      const label=a.querySelector('.menu-text') || a;
+      label.textContent=labels[lang][pages.indexOf(dest.page)];
+      a.classList.toggle('active',dest.page===page);
+      if (dest.page===page) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+    }
+  }
+  const brand=document.querySelector('.navbar-brand');
+  if(brand?.tagName==='A') brand.href=fileFor('index',lang);
+  const brandImage=document.querySelector('.navbar-logo');
+  if(brandImage) brandImage.alt=ui[lang].logo;
+  const toggler=document.querySelector('.navbar-toggler');
+  if(toggler) toggler.setAttribute('aria-label',ui[lang].toggle);
+  const foot=document.querySelector('.nav-footer-right');
+  if(foot) {
+    const text=foot.querySelector('p') || foot;
+    text.textContent=footer[lang];
+  }
+  for(const a of document.querySelectorAll('.full-publication-links a')){
+    if(a.textContent.trim()==='Record →') a.textContent=ui[lang].record;
+  }
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
@@ -614,7 +685,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© Ana Donate</p>
+<p>© Ana Donate, PhD</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

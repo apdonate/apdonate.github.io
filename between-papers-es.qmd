@@ -1,0 +1,23 @@
+---
+lang: es
+title: "& between papers"
+toc: false
+---
+
+*Sobre ciencia, investigación y el lado humano de la vida académica.*
+
+**Por Ana Paula Donate, PhD**
+
+Un boletín sobre convertirse en investigador y ejercer la investigación: explorando los métodos científicos, la escritura académica, la incertidumbre, la identidad y la experiencia cotidiana de la vida académica.
+
+Para estudiantes, investigadores y personas interesadas en la ciencia psicológica y en cómo se produce el conocimiento.
+
+## Sobre qué escribo
+
+- Métodos de investigación, estadística y escritura científica
+- Carrera académica y oportunidades internacionales
+- Ciencia psicológica y pensamiento crítico
+- Identidad, bienestar y vida académica
+- Lecturas y recursos para la investigación
+
+[Leer en Substack ↗](https://substack.com/@andbetweenpapers){.btn .btn-primary}

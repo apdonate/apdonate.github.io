@@ -1,0 +1,19 @@
+:::: {.full-publication-list}
+
+::::: {.full-publication-row}
+
+:::::: {.full-publication-year}
+2026
+::::::
+
+:::::: {.full-publication-main}
+Donate, A. P. G. *Affective vulnerability and health correlates of cannabis use: Insights from between- and within-person approaches*. PhD dissertation, Aarhus University, Denmark.
+::::::
+
+:::::: {.full-publication-links}
+[PDF →](files/APGD_PhD_Dissertation_2026.pdf)
+::::::
+
+:::::
+
+::::

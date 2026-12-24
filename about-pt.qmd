@@ -1,0 +1,81 @@
+---
+lang: pt-BR
+title: "Sobre mim"
+description: "Ana Donate — psicóloga clínica, pesquisadora de pós-doutorado e educadora"
+format:
+  html:
+    allow-html: true
+---
+
+```{=html}
+<div class="about-hero">
+  <div class="about-hero-main">
+    <p class="about-kicker">Psicóloga clínica · Pesquisadora · Educadora</p>
+    <p class="about-lead">De São Paulo a Copenhague.</p>
+    <p class="about-introduction">Sou psicóloga clínica brasileira e pesquisadora de pós-doutorado no grupo VIRTU, Psychiatric Center Copenhagen. Minha trajetória profissional conecta prática clínica, pesquisa científica, ensino e aplicação do conhecimento científico em diferentes contextos culturais e institucionais.</p>
+    <nav class="about-hero-cv" aria-label="Currículo">
+      <a class="about-action-secondary" href="files/Ana_Donate_CV_2026.pdf">Baixar currículo completo · PDF →</a>
+    </nav>
+  </div>
+  <div class="about-question">
+    <p class="about-question-label">Uma pergunta que orientou meu trabalho</p>
+    <p>Por que as pessoas muitas vezes compreendem o que precisam mudar, mas têm dificuldade de mudar o que acontece na vida cotidiana?</p>
+  </div>
+</div>
+
+<section class="about-origin">
+  <div class="about-origin-marker" aria-hidden="true"><i></i></div>
+  <div class="about-origin-copy">
+    <h2>Da prática clínica à pesquisa</h2>
+    <p>Minha formação clínica e meu trabalho com adultos me ensinaram que as dificuldades psicológicas raramente ocorrem de forma isolada. Em vez de se encaixarem perfeitamente em categorias, frequentemente envolvem processos emocionais, comportamentais e contextuais interligados.</p>
+    <p>Concluí formação de pós-graduação em terapia cognitivo-comportamental e tenho trabalhado com intervenções psicológicas individualizadas e informadas por evidências. Essa experiência clínica continua orientando as perguntas que investigo.</p>
+  </div>
+</section>
+
+<section class="about-development">
+  <header class="about-section-heading">
+    <h2>Formação acadêmica</h2>
+  </header>
+  <div class="about-development-grid">
+    <article class="about-development-item about-development-blue">
+      <p class="about-development-place">2010–2015 · Psicologia</p>
+      <h3>Universidade Presbiteriana Mackenzie</h3>
+      <p>Graduação em Psicologia, Brasil. Pesquisas iniciais em neurociência social e cognitiva.</p>
+    </article>
+    <article class="about-development-item about-development-pink">
+      <p class="about-development-place">2019–2021 · Mestrado em Psicobiologia</p>
+      <h3>Universidade Federal de São Paulo</h3>
+      <p>Pesquisa clínica sobre uso de substâncias, impulsividade e prevenção de recaídas baseada em mindfulness.</p>
+    </article>
+    <article class="about-development-item about-development-red">
+      <p class="about-development-place">2023–2026 · PhD</p>
+      <h3>Aarhus University</h3>
+      <p>Psicologia e Ciências do Comportamento. Pesquisa de doutorado no Centre for Alcohol and Drug Research, com estágio de pesquisa na Erasmus University Rotterdam (2024–2025).</p>
+    </article>
+  </div>
+</section>
+
+<section class="about-premise">
+  <p class="about-premise-label">Um princípio que conecta meu trabalho</p>
+  <p class="about-premise-text">A Psicologia deve ser metodologicamente responsável, clinicamente útil e atenta aos contextos em que as pessoas vivem.</p>
+</section>
+
+<div class="about-approach">
+  <div class="about-approach-main">
+    <h2>Ensino, atuação acadêmica e sociedade</h2>
+    <p>Tenho lecionado sobre intervenções psicológicas, uso de substâncias, métodos de pesquisa e estatística em diferentes níveis de formação acadêmica e profissional no Brasil e na Dinamarca.</p>
+    <p>Minha atuação acadêmica inclui mentoria de pesquisadores em início de carreira e contribuições a iniciativas de prevenção do uso de substâncias informadas por evidências, por meio do CRIA CIÊNCIA, no Brasil. Valorizo pesquisas que possam subsidiar políticas públicas, formação profissional e práticas em saúde mental, sem perder de vista os contextos sociais e culturais.</p>
+  </div>
+  <div class="about-measurement">
+    <p class="about-measurement-label">Além do currículo formal</p>
+    <p>Tenho interesse em tornar os métodos científicos mais acessíveis e criar espaço para conversas sobre incerteza, formação e as realidades da vida acadêmica.</p>
+    <a href="between-papers-pt.html">&amp; between papers →</a>
+  </div>
+</div>
+
+<nav class="about-actions" aria-label="Saiba mais">
+  <a class="about-action-primary" href="files/Ana_Donate_CV_2026.pdf">Baixar currículo · PDF →</a>
+  <a class="about-action-secondary" href="research-pt.html">Conheça minhas pesquisas →</a>
+  <a class="about-action-text" href="contact-pt.html">Contato →</a>
+</nav>
+```

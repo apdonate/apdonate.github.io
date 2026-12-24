@@ -1,0 +1,136 @@
+---
+lang: es
+title: "Investigación"
+description: "Afecto, autorregulación, psicosis, consumo de sustancias y evaluación de intervenciones"
+---
+
+::: {.research-intro}
+
+<p class="research-lead">
+¿Cómo se desarrollan y cambian los procesos psicológicos en la vida cotidiana?
+</p>
+
+Mi agenda de investigación a largo plazo integra la psicología clínica, los métodos longitudinales intensivos y la medición psicológica para comprender cómo las dificultades de salud mental persisten o cambian en la vida cotidiana. Una pregunta central es cómo distinguir la variación entre personas de los cambios dentro de cada persona, y cómo esta distinción puede orientar la evaluación y las intervenciones.
+
+:::
+
+::: {.research-model}
+
+<h2 class="research-section-label">Mi agenda de investigación</h2>
+
+:::: {.research-model-flow}
+
+::::: {.model-node}
+
+<span class="model-shape model-square"></span>
+
+<p class="model-stage">Punto de partida</p>
+
+### Vulnerabilidades
+
+¿Qué difiere entre las personas?
+
+<p>Regulación emocional, impulsividad, motivos y experiencias previas.</p>
+
+:::::
+
+<div class="model-arrow">→</div>
+
+::::: {.model-node}
+
+<span class="model-shape model-circle"></span>
+
+<p class="model-stage">En la vida cotidiana</p>
+
+### Procesos cotidianos
+
+¿Qué ocurre dentro de cada persona?
+
+<p>Afecto, motivación, contexto, conducta y autorregulación a lo largo del tiempo.</p>
+
+:::::
+
+<div class="model-arrow">→</div>
+
+::::: {.model-node}
+
+<span class="model-shape model-triangle"></span>
+
+<p class="model-stage">A lo largo del tiempo</p>
+
+### Resultados y cambio
+
+¿Por qué importa?
+
+<p>Sueño, salud mental, funcionamiento y respuestas a las intervenciones.</p>
+
+:::::
+
+::::
+
+Las flechas organizan tres preguntas de investigación complementarias; no implican una única trayectoria causal ni una relación causal establecida. Mi objetivo es desarrollar enfoques más sensibles al contexto para la medición, la comprensión de la variabilidad individual y la evaluación del cambio clínico y funcional.
+
+:::
+
+::: {.research-methods-summary}
+
+## Experiencia metodológica
+
+<div class="research-methods-compact">
+
+<div>
+<h3>Dinámica de la vida cotidiana</h3>
+<p>Muestreo de experiencias (ESM/EMA), diseños longitudinales intensivos y modelización multinivel e intraindividual.</p>
+</div>
+
+<div>
+<h3>Medición</h3>
+<p>Psicometría, adaptación transcultural y evaluación de constructos psicológicos.</p>
+</div>
+
+<div>
+<h3>Evaluación de intervenciones</h3>
+<p>Ensayos clínicos, resultados longitudinales y flujos analíticos reproducibles en R, con un interés creciente en la evaluación económica en salud.</p>
+</div>
+
+</div>
+
+:::
+
+```{=html}
+<section class="research-project-section" id="projects" aria-labelledby="current-research-heading">
+  <h2 id="current-research-heading">Proyectos y colaboraciones actuales</h2>
+  <div class="research-projects-list">
+    <article class="research-project-entry accent-pink" id="daily-life-and-schizophrenia">
+      <h3>ENGAGE · Vida cotidiana y psicosis</h3>
+      <p class="research-project-meta">Investigadora posdoctoral · Grupo VIRTU, Psychiatric Center Copenhagen</p>
+      <p>Investigación mediante muestreo de experiencias sobre las relaciones entre motivación, actividades cotidianas, afecto, contexto social y funcionamiento diario en personas con psicosis.</p>
+    </article>
+    <article class="research-project-entry accent-blue" id="challenge-avatar-therapy">
+      <h3>CHALLENGE · Terapia con avatares</h3>
+      <p class="research-project-meta">Investigadora posdoctoral · Grupo VIRTU, Psychiatric Center Copenhagen</p>
+      <p>Evaluación de terapia de realidad virtual con avatares para alucinaciones auditivas verbales persistentes, con énfasis en resultados clínicos y funcionales, evaluación económica en salud y seguimiento a largo plazo.</p>
+    </article>
+    <article class="research-project-entry accent-red" id="cannabis-use-in-daily-life">
+      <h3>Consumo de cannabis en la vida cotidiana</h3>
+      <p class="research-project-meta">Investigación doctoral (2023–2026) · Colaboradora de investigación, Centre for Alcohol and Drug Research, Aarhus University</p>
+      <p>Investigación doctoral y colaboraciones en curso sobre consumo de cannabis, afecto, regulación emocional, sueño y salud mental, integrando enfoques interindividuales y longitudinales intensivos.</p>
+      <a href="publications-es.html">Publicaciones relacionadas →</a>
+    </article>
+  </div>
+  <h2 class="earlier-research-heading">Investigaciones anteriores</h2>
+  <div class="research-methods-compact earlier-research">
+    <article id="substance-use-impulsivity-and-mindfulness-meditation">
+      <h3>Consumo de sustancias, impulsividad y mindfulness</h3>
+      <p class="research-project-meta">NEPSIS · Universidade Federal de São Paulo</p>
+      <p>Prevención de recaídas basada en mindfulness e impulsividad en personas en tratamiento por trastornos por consumo de sustancias.</p>
+    </article>
+    <article id="social-exclusion-and-affective-responses">
+      <h3>Exclusión social y respuestas afectivas</h3>
+      <p class="research-project-meta">Universidade Presbiteriana Mackenzie</p>
+      <p>Investigación experimental sobre ostracismo, amenaza social y respuestas afectivas y autorregulatorias.</p>
+    </article>
+  </div>
+  <p class="research-projects-end"><a href="publications-es.html">Ver publicaciones →</a></p>
+</section>
+```

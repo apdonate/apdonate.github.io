@@ -1,0 +1,131 @@
+:::: {.full-publication-list}
+
+::::: {.full-publication-row}
+
+:::::: {.full-publication-year}
+2026
+::::::
+
+:::::: {.full-publication-main}
+Donate, A. P. G., Cousijn, J., Rømer Thomsen, K., & Kroon, E. Cannabis use, affect and emotion regulation in daily life: A 3-week experience sampling method study in people who smoke cannabis almost daily. *Addiction*.
+::::::
+
+:::::: {.full-publication-links}
+[DOI →](https://doi.org/10.1111/add.70525)
+::::::
+
+:::::
+
+::::: {.full-publication-row}
+
+:::::: {.full-publication-year}
+2026
+::::::
+
+:::::: {.full-publication-main}
+Donate, A. P. G., Cousijn, J., & Rømer Thomsen, K. Beyond cannabis use severity: Associations of cannabis product type with sleep quality and mental health. *Psychopharmacology*. 
+::::::
+
+:::::: {.full-publication-links}
+[DOI →](https://doi.org/10.1007/s00213-026-07103-x)
+::::::
+
+:::::
+
+::::: {.full-publication-row}
+
+:::::: {.full-publication-year}
+2023
+::::::
+
+:::::: {.full-publication-main}
+Donate, A. P. G., Macedo, E. C. de, Bedendo, A., Félix Júnior, I., Gallo, G. G., Opaleye, E. S., & Noto, A. R. The effect of mindfulness on decision-making, inhibitory control, and impulsivity of substance use disorder in-treatment patients: A randomized clinical trial. *PLOS ONE, 18*, 1–17.
+::::::
+
+:::::: {.full-publication-links}
+[DOI →](https://doi.org/10.1371/journal.pone.0293502)
+::::::
+
+:::::
+
+::::: {.full-publication-row}
+
+:::::: {.full-publication-year}
+2023
+::::::
+
+:::::: {.full-publication-main}
+José Félix-Junior, I., Sátiro Opaleye, E., Goncalves Donate, A. P., Bedendo, A., Pires, M., Fernandes, C., Bowen, S., & Noto, A. R. Effectiveness of mindfulness for anger expression on men in treatment for substance use disorders: A randomized controlled trial. *International Journal of Mental Health and Addiction, 23*.
+::::::
+
+:::::: {.full-publication-links}
+[DOI →](https://doi.org/10.1007/s11469-023-01113-y)
+::::::
+
+:::::
+
+::::: {.full-publication-row}
+
+:::::: {.full-publication-year}
+2022
+::::::
+
+:::::: {.full-publication-main}
+Félix-Junior, I. J., Donate, A. P. G., Noto, A. R., Galduróz, J. C. F., Simionato, N. M., & Opaleye, E. S. Mindfulness-based interventions in inpatient treatment for substance use disorders: A systematic review. *Addictive Behaviors Reports, 16*, 100467.
+::::::
+
+:::::: {.full-publication-links}
+[DOI →](https://doi.org/10.1016/j.abrep.2022.100467)
+::::::
+
+:::::
+
+::::: {.full-publication-row}
+
+:::::: {.full-publication-year}
+2020
+::::::
+
+:::::: {.full-publication-main}
+Gallo, G. G., Curado, D. F., Opaleye, E. S., Donate, A. P. G., Scattone, V. V., & Noto, A. R. Impulsivity and mindfulness among inpatients with alcohol use disorder. *Substance Use & Misuse, 56*, 25–32.
+::::::
+
+:::::: {.full-publication-links}
+[DOI →](https://doi.org/10.1080/10826084.2020.1833924)
+::::::
+
+:::::
+
+::::: {.full-publication-row}
+
+:::::: {.full-publication-year}
+2017
+::::::
+
+:::::: {.full-publication-main}
+Donate, A. P. G., Marques, L. M., Lapenta, O. M., Asthana, M. K., Amodio, D., & Boggio, P. S. Ostracism via virtual chat room—effects on basic needs, anger and pain. *PLOS ONE, 12*, e0184215.
+::::::
+
+:::::: {.full-publication-links}
+[DOI →](https://doi.org/10.1371/journal.pone.0184215)
+::::::
+
+:::::
+
+::::: {.full-publication-row}
+
+:::::: {.full-publication-year}
+2017
+::::::
+
+:::::: {.full-publication-main}
+Manfredi, M., Proverbio, A. M., Gonçalves Donate, A. P., Macarini Gonçalves Vieira, S., Comfort, W. E., De Araújo Andreoli, M., & Boggio, P. S. tDCS application over the STG improves the ability to recognize and appreciate elements involved in humor processing. *Experimental Brain Research, 235*, 1843–1852.
+::::::
+
+:::::: {.full-publication-links}
+[DOI →](https://doi.org/10.1007/s00221-017-4932-5)
+::::::
+
+:::::
+
+::::

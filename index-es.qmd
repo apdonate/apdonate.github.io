@@ -1,0 +1,134 @@
+---
+lang: es
+title: ""
+page-layout: full
+title-block: false
+description: "Psicología clínica, procesos de la vida cotidiana e investigación en salud mental"
+image: images/Myself_Defense.webp
+---
+
+::: {.hero}
+
+:::: {.grid .hero-grid}
+
+::: {.g-col-7}
+
+<p class="hero-name">Ana Donate · Psicóloga clínica · Investigadora posdoctoral</p>
+
+# Comprender los procesos psicológicos y el cambio en la vida cotidiana.
+
+Investigo cómo las emociones, la motivación y la conducta varían dentro de cada persona y entre personas, y qué significan estos patrones para la salud mental y las intervenciones psicológicas. Soy psicóloga clínica e investigadora posdoctoral en el grupo VIRTU, Psychiatric Center Copenhagen.
+
+
+::: {.hero-actions}
+[Conoce mi investigación](research-es.qmd){.btn .btn-primary}
+[Sobre mí](about-es.qmd){.btn .btn-outline}
+:::
+
+:::
+
+::: {.g-col-5}
+
+![](images/Myself_Defense.webp){.hero-photo alt="Retrato de Ana Donate"}
+
+:::
+
+::::
+
+:::
+
+::: {.home-projects}
+
+:::: {.section-heading-row}
+
+## Investigación actual
+
+[Explora la investigación →](research-es.qmd){.section-link}
+
+::::
+
+:::: {.home-project-grid .home-two-projects}
+
+::::: {.home-project .home-project-pink}
+
+### ENGAGE · Vida cotidiana y psicosis
+
+Muestreo de experiencias, motivación y funcionamiento cotidiano.
+
+[Ver proyecto →](research-es.qmd#daily-life-and-schizophrenia){.home-project-link}
+
+:::::
+
+::::: {.home-project .home-project-blue}
+
+### CHALLENGE · Terapia con avatares
+
+Intervenciones psicológicas, resultados clínicos y economía de la salud.
+
+[Ver proyecto →](research-es.qmd#challenge-avatar-therapy){.home-project-link}
+
+:::::
+
+::::
+
+:::
+
+::: {.selected-publications}
+
+:::: {.section-heading-row}
+
+## Publicaciones recientes
+
+[Ver todas las publicaciones →](publications-es.qmd){.section-link}
+
+::::
+
+:::: {.publication-list}
+
+::::: {.publication-row}
+
+:::::: {.publication-year}
+2026
+::::::
+
+:::::: {.publication-main}
+**Cannabis use, affect and emotion regulation in daily life: A 3-week experience sampling method study in people who smoke cannabis almost daily**  
+*Addiction*
+::::::
+
+:::::: {.publication-links}
+[DOI →](https://doi.org/10.1111/add.70525){.publication-link}
+::::::
+
+:::::
+
+::::: {.publication-row}
+
+:::::: {.publication-year}
+2026
+::::::
+
+:::::: {.publication-main}
+**Beyond cannabis use severity: Associations of cannabis product type with sleep quality and mental health**  
+*Psychopharmacology*
+::::::
+
+:::::: {.publication-links}
+[DOI →](https://doi.org/10.1007/s00213-026-07103-x){.publication-link}
+::::::
+
+:::::
+
+::::
+
+:::
+
+```{=html}
+<section class="home-newsletter" aria-labelledby="home-newsletter-title">
+  <div>
+    <h2 id="home-newsletter-title">&amp; between papers</h2>
+    <p>Reflexiones sobre ciencia, investigación y el lado humano de la vida académica.</p>
+    <a class="newsletter-light-link" href="between-papers-es.html">Explora el boletín →</a>
+  </div>
+</section>
+```

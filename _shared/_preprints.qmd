@@ -1,0 +1,19 @@
+:::: {.full-publication-list}
+
+::::: {.full-publication-row}
+
+:::::: {.full-publication-year}
+2025
+::::::
+
+:::::: {.full-publication-main}
+Feldstein Ewing, S. W., Dash, G. F., Hudson, K. A., Hyun, B., Yang, M., Stahl, L., Thomsen, K. R., Gonçalves Donate, A. P., & Filbey, F. M. The protocol for: Do peers enhance alcohol use outcomes in group motivational interviewing? A translational clinical trial investigating brain synchrony in underage emerging adults during an fMRI hyperscanning task and its association with 12-month alcohol use reductions. *medRxiv*.
+::::::
+
+:::::: {.full-publication-links}
+[DOI →](https://doi.org/10.64898/2025.12.10.25341908)
+::::::
+
+:::::
+
+::::

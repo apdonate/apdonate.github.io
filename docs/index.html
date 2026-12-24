@@ -115,6 +115,20 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Contact</span></a>
   </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">EN</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index-pt.html"> 
+<span class="menu-text">PT</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index-es.html"> 
+<span class="menu-text">ES</span></a>
+  </li>  
+</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
@@ -203,16 +217,94 @@ Ana Donate · Clinical psychologist · Postdoctoral researcher
 </div>
 <section class="home-newsletter" aria-labelledby="home-newsletter-title">
   <div>
-    <h2 id="home-newsletter-title" class="anchored">Between Papers.</h2>
-    <p>Notes on research, academic life, and becoming a scientist.</p>
+    <h2 id="home-newsletter-title" class="anchored">&amp; between papers</h2>
+    <p>Notes on science, research, and the human side of academic life.</p>
     <a class="newsletter-light-link" href="between-papers.html">Explore the newsletter →</a>
   </div>
-  <p class="home-newsletter-language">English · Português</p>
 </section>
 
 
 
 </main> <!-- /main -->
+<script>
+(() => {
+  'use strict';
+  const pages = ['index','about','research','publications','between-papers','contact'];
+  const langs = ['en','pt','es'];
+  const labels = {
+    en: ['Home','About','Research','Publications','Between Papers','Contact'],
+    pt: ['Início','Sobre mim','Pesquisa','Publicações','Between Papers','Contato'],
+    es: ['Inicio','Sobre mí','Investigación','Publicaciones','Between Papers','Contacto']
+  };
+  const names = {en:'English',pt:'Português',es:'Español'};
+  const htmlLang = {en:'en',pt:'pt-BR',es:'es'};
+  const footer = {en:'Psychology · Research · Clinical Practice',pt:'Psicologia · Pesquisa · Prática clínica',es:'Psicología · Investigación · Práctica clínica'};
+  const ui = {
+    en: {language:'Website language',logo:'Ana Donate — Psychologist and researcher',record:'Record →',toggle:'Toggle navigation'},
+    pt: {language:'Idioma do site',logo:'Ana Donate — Psicóloga e pesquisadora',record:'Registro →',toggle:'Alternar navegação'},
+    es: {language:'Idioma del sitio',logo:'Ana Donate — Psicóloga e investigadora',record:'Registro →',toggle:'Alternar navegación'}
+  };
+  const fileFor = (page,lang) => page+(lang==='en'?'':'-'+lang)+'.html';
+  function parseFile(path) {
+    const last = path.split('/').pop() || 'index.html';
+    const match = last.match(/^(index|about|research|publications|between-papers|contact)(?:-(pt|es))?\.html$/);
+    return match ? {page:match[1],lang:match[2] || 'en'} : null;
+  }
+  const current = parseFile(location.pathname) || {page:'index',lang:'en'};
+  const {page,lang} = current;
+  document.documentElement.lang = htmlLang[lang];
+  const menu = document.querySelector('#navbarCollapse') || document.querySelector('.navbar-collapse');
+  const all = [...document.querySelectorAll('.navbar a.nav-link')];
+  const switches = all.filter(a => langs.includes(a.textContent.trim().toLowerCase()) && a.textContent.trim().length===2);
+  const switchList = switches[0]?.closest('ul');
+  if (switchList && switches.every(a => a.closest('ul')===switchList)) {
+    switchList.classList.add('apd-language-switcher');
+    switchList.setAttribute('aria-label',ui[lang].language);
+    const host = document.querySelector('.quarto-navbar-tools');
+    if (host) host.prepend(switchList);
+  }
+  for (const a of all) {
+    const code = a.textContent.trim().toLowerCase();
+    if (switches.includes(a)) {
+      const href = fileFor(page,code);
+      a.href=href;
+      a.hreflang=htmlLang[code];
+      a.lang=htmlLang[code];
+      a.title=names[code];
+      a.setAttribute('aria-label',names[code]);
+      a.classList.toggle('active',code===lang);
+      if (code===lang) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+      // Preserve stable deep links to research projects across languages.
+      a.addEventListener('click', () => {
+        if (/^#(?:projects|daily-life-and-schizophrenia|challenge-avatar-therapy|cannabis-use-in-daily-life|substance-use-impulsivity-and-mindfulness-meditation|social-exclusion-and-affective-responses)$/.test(location.hash)) a.href=href+location.hash;
+      });
+    } else {
+      let dest;
+      try {dest=parseFile(new URL(a.href,location.href).pathname);} catch {}
+      if (!dest) continue;
+      a.href=fileFor(dest.page,lang);
+      const label=a.querySelector('.menu-text') || a;
+      label.textContent=labels[lang][pages.indexOf(dest.page)];
+      a.classList.toggle('active',dest.page===page);
+      if (dest.page===page) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+    }
+  }
+  const brand=document.querySelector('.navbar-brand');
+  if(brand?.tagName==='A') brand.href=fileFor('index',lang);
+  const brandImage=document.querySelector('.navbar-logo');
+  if(brandImage) brandImage.alt=ui[lang].logo;
+  const toggler=document.querySelector('.navbar-toggler');
+  if(toggler) toggler.setAttribute('aria-label',ui[lang].toggle);
+  const foot=document.querySelector('.nav-footer-right');
+  if(foot) {
+    const text=foot.querySelector('p') || foot;
+    text.textContent=footer[lang];
+  }
+  for(const a of document.querySelectorAll('.full-publication-links a')){
+    if(a.textContent.trim()==='Record →') a.textContent=ui[lang].record;
+  }
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
@@ -639,7 +731,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© Ana Donate</p>
+<p>© Ana Donate, PhD</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

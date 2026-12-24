@@ -1,0 +1,83 @@
+---
+lang: pt-BR
+title: "Contato"
+format:
+  html:
+    allow-html: true
+---
+
+
+
+
+```{=html}
+<div class="contact-stage">
+
+  <div class="contact-statement">
+
+    <p class="contact-eyebrow">
+      Ideias · Trocas · Colaboração
+    </p>
+
+    <p class="contact-statement-text">
+      Algumas ideias são melhores quando exploradas em conjunto.
+    </p>
+
+    <div class="contact-geometry" aria-hidden="true">
+      <span class="contact-square"></span>
+      <span class="contact-circle"></span>
+      <span class="contact-triangle"></span>
+    </div>
+
+  </div>
+
+  <div class="contact-action">
+
+    <p class="contact-action-label">
+      Entre em contato
+    </p>
+
+    <h2>
+      Pesquisa, ensino<br>
+      e colaboração
+    </h2>
+
+    <p>
+      Estou aberta a propostas de colaboração científica em saúde mental, métodos longitudinais intensivos e mensuração psicológica, bem como convites para palestras, ensino, workshops e consultoria científica. Se houver convergência de interesses, entre em contato.
+    </p>
+
+    <p class="contact-address">
+      pauladonate [at] gmail.com
+    </p>
+
+    <a class="contact-email-button"
+       href="mailto:pauladonate@gmail.com">
+      Enviar e-mail →
+    </a>
+
+  </div>
+
+</div>
+
+<nav class="contact-network" aria-label="Perfis acadêmicos">
+
+  <a href="https://scholar.google.com/citations?user=MC3Dc6UAAAAJ&hl=en"
+     target="_blank"
+     rel="noopener">
+    Google Scholar ↗
+  </a>
+
+  <a href="https://orcid.org/0000-0003-3048-3042"
+     target="_blank"
+     rel="noopener">
+    ORCID ↗
+  </a>
+
+  <a href="https://www.linkedin.com/in/anapauladonate/"
+     target="_blank"
+     rel="noopener">
+    LinkedIn ↗
+  </a>
+
+</nav>
+
+```

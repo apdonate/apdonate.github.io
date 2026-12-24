@@ -1,0 +1,23 @@
+---
+lang: pt-BR
+title: "& between papers"
+toc: false
+---
+
+*Sobre ciência, pesquisa e o lado humano da vida acadêmica.*
+
+**Por Ana Paula Donate, PhD**
+
+Uma newsletter sobre tornar-se e ser pesquisador — explorando métodos científicos, escrita acadêmica, incerteza, identidade e a experiência cotidiana da vida acadêmica.
+
+Para estudantes, pesquisadores e pessoas interessadas em ciência psicológica e em como o conhecimento é produzido.
+
+## Sobre o que escrevo
+
+- Métodos de pesquisa, estatística e escrita científica
+- Carreira acadêmica e oportunidades internacionais
+- Ciência psicológica e pensamento crítico
+- Identidade, bem-estar e vida acadêmica
+- Leituras e recursos para pesquisa
+
+[Leia no Substack ↗](https://substack.com/@andbetweenpapers){.btn .btn-primary}

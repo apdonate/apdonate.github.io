@@ -3,6 +3,7 @@ project:
   output-dir: docs
   render:
     - "*.qmd"
+    - "!_shared/**"
   resources:
     - assets/**
     - images/**
@@ -30,14 +31,24 @@ website:
         text: Between Papers
       - href: contact.qmd
         text: Contact
+    right:
+      - href: index.qmd
+        text: EN
+      - href: index-pt.qmd
+        text: PT
+      - href: index-es.qmd
+        text: ES
   page-footer:
-    left: "© Ana Donate"
+    left: "© Ana Donate, PhD"
     right: "Psychology · Research · Clinical Practice"
+
+lang: en
 
 format:
   html:
     theme: cosmo
     css: styles.css
+    include-after-body: _language-navigation.html
     toc: false
     smooth-scroll: true
     link-external-newwindow: true

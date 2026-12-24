@@ -1,0 +1,41 @@
+---
+lang: pt-BR
+title: "Publicações"
+description: "Artigos revisados por pares, preprints, teses e capítulos de livros"
+---
+
+<p class="publications-intro">
+Minhas publicações abrangem afeto, regulação emocional, uso de substâncias, métodos longitudinais intensivos e ciência psicológica clínica. Para consultar minhas publicações mais recentes, acesse meu <a href="https://scholar.google.com/citations?user=MC3Dc6UAAAAJ&amp;hl=en">perfil no Google Scholar</a>.
+</p>
+
+::: {.full-publication-section}
+
+## Artigos revisados por pares
+
+{{< include _shared/_articles.qmd >}}
+
+:::
+
+::: {.full-publication-section}
+
+## Preprints e protocolos
+
+{{< include _shared/_preprints.qmd >}}
+
+:::
+
+::: {.full-publication-section}
+
+## Teses e dissertações
+
+{{< include _shared/_theses.qmd >}}
+
+:::
+
+::: {.full-publication-section}
+
+## Capítulos de livros
+
+{{< include _shared/_chapters.qmd >}}
+
+:::

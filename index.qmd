@@ -125,10 +125,9 @@ Psychological interventions, clinical outcomes, and health economics.
 ```{=html}
 <section class="home-newsletter" aria-labelledby="home-newsletter-title">
   <div>
-    <h2 id="home-newsletter-title">Between Papers.</h2>
-    <p>Notes on research, academic life, and becoming a scientist.</p>
+    <h2 id="home-newsletter-title">&amp; between papers</h2>
+    <p>Notes on science, research, and the human side of academic life.</p>
     <a class="newsletter-light-link" href="between-papers.html">Explore the newsletter →</a>
   </div>
-  <p class="home-newsletter-language">English · Português</p>
 </section>
 ```
