@@ -1,39 +1,26 @@
 ---
-title: "Between Papers"
-title-block: false
-description: "Between Papers — notes on science, research, and academic life by Ana Paula Donate, PhD"
+title: "& between papers"
+toc: false
 ---
 
-```{=html}
-<section class="newsletter-hero" aria-labelledby="newsletter-title">
-  <p class="newsletter-byline">By Ana Paula Donate, PhD</p>
-  <h1 id="newsletter-title">Between Papers.</h1>
-  <p class="newsletter-subtitle">On science, research, and the human side of academic life.</p>
-  <nav aria-label="Language" class="newsletter-language">
-    <a href="#english">English</a>
-    <a href="#portugues" lang="pt-BR">Português</a>
-  </nav>
-</section>
-<section id="english" class="newsletter-section" lang="en" aria-labelledby="english-heading">
-  <h2 id="english-heading">Notes on becoming a researcher</h2>
-  <p>Between Papers is a newsletter for students and early-career researchers in psychology and health sciences. It is a space to think through scientific methods, academic writing, uncertainty, and the everyday experience of building a research career.</p>
-  <div class="newsletter-topics">
-    <span>Methods, statistics, and writing</span>
-    <span>Academic careers and opportunities</span>
-    <span>Identity, wellbeing, and academic life</span>
-    <span>Readings and research resources</span>
-  </div>
-  <p class="newsletter-launch">Launch and subscription details will be announced here.</p>
-</section>
-<section id="portugues" class="newsletter-section" lang="pt-BR" aria-labelledby="portuguese-heading">
-  <h2 id="portuguese-heading">Notas sobre se tornar pesquisador</h2>
-  <p>A Between Papers é uma newsletter para estudantes e pesquisadores em início de carreira na Psicologia e nas ciências da saúde. Um espaço para pensar sobre métodos científicos, escrita acadêmica, incerteza e os desafios cotidianos de construir uma carreira em pesquisa.</p>
-  <div class="newsletter-topics">
-    <span>Metodologia, estatística e escrita</span>
-    <span>Carreira acadêmica e oportunidades</span>
-    <span>Identidade, bem-estar e vida acadêmica</span>
-    <span>Leituras e recursos para pesquisa</span>
-  </div>
-  <p class="newsletter-launch">As informações sobre o lançamento e as inscrições serão divulgadas aqui.</p>
-</section>
-```
+*On science, research, and the human side of academic life.*
+
+**By Ana Paula Donate, PhD**
+
+A newsletter about becoming and being a researcher — 
+exploring scientific methods, academic writing, 
+uncertainty, identity, and the everyday experience 
+of academic life.
+
+Written for students, researchers, and anyone curious 
+about psychological science and how knowledge is produced.
+
+## What I write about
+
+- Research methods, statistics, and scientific writing
+- Academic careers and international opportunities
+- Psychological science and critical thinking
+- Identity, wellbeing, and academic life
+- Readings and research resources
+
+[Read on Substack ↗](https://substack.com/@andbetweenpapers){.btn .btn-primary}
