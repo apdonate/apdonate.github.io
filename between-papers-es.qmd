@@ -6,7 +6,7 @@ toc: false
 
 *Sobre ciencia, investigación y el lado humano de la vida académica.*
 
-**Por Ana Paula Donate, PhD**
+**Por Ana Paula Donate, quarto renderPhD**
 
 Un boletín sobre la formación y la trayectoria de quienes se dedican a la investigación. Un espacio para reflexionar sobre los métodos científicos, la escritura académica, la incertidumbre, la identidad y los desafíos de la vida académica.
 

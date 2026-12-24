@@ -74,11 +74,23 @@ format:
     ORCID ↗
   </a>
 
-  <a href="https://www.linkedin.com/in/anapauladonate/"
+  <a href="https://www.linkedin.com/in/anapdonate/"
      target="_blank"
      rel="noopener">
     LinkedIn ↗
   </a>
+
+<a href="https://www.instagram.com/draanapdonate/"
+   target="_blank"
+   rel="noopener">
+  Instagram ↗
+</a>
+
+<a href="https://research.regionh.dk/en/persons/ana-paula-goncalves-donate/"
+   target="_blank"
+   rel="noopener">
+  Institutional Profile ↗
+</a>
 
 </nav>
 
