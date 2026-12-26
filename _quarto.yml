@@ -11,6 +11,7 @@ project:
 
 website:
   title: "Ana Donate"
+  site-url: "https://anapdonate.com"
   description: "Clinical psychologist and postdoctoral researcher in mental health, everyday-life processes, and intervention evaluation."
   navbar:
     title: false
