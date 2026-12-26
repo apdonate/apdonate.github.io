@@ -1,26 +1,19 @@
 ---
-title: "& between papers"
+title: '& between papers'
 toc: false
+page-layout: full
+title-block: false
+description: Notes on science, research, and the human side of academic life.
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://anapdonate.com/between-papers.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://anapdonate.com/between-papers-pt.html">
+    <link rel="alternate" hreflang="es" href="https://anapdonate.com/between-papers-es.html">
+    <link rel="alternate" hreflang="x-default" href="https://anapdonate.com/between-papers.html">
 ---
 
-*On science, research, and the human side of academic life.*
-
-**By Ana Paula Donate, PhD**
-
-A newsletter about becoming and being a researcher — 
-exploring scientific methods, academic writing, 
-uncertainty, identity, and the everyday experience 
-of academic life.
-
-Written for students, researchers, and anyone curious 
-about psychological science and how knowledge is produced.
-
-## What I write about
-
-- Research methods, statistics, and scientific writing
-- Academic careers and international opportunities
-- Psychological science and critical thinking
-- Identity, wellbeing, and academic life
-- Readings and research resources
-
-[Read on Substack ↗](https://substack.com/@andbetweenpapers){.btn .btn-primary}
+```{=html}
+<section class="apd-page apd-newsletter">
+ <header class="apd-news-masthead"><p class="apd-page-label">Newsletter</p><h1>&amp; between papers.</h1><p class="apd-news-tagline">Notes on science, research, and the human side of academic life.</p><p class="apd-news-byline">By Ana Paula Donate, PhD</p><a class="apd-button apd-button-light" href="https://substack.com/@andbetweenpapers">Read on Substack ↗</a></header>
+ <div class="apd-news-content"><div class="apd-longform"><p>A newsletter about becoming and being a researcher — exploring scientific methods, academic writing, uncertainty, identity, and the everyday experience of academic life.</p><p>Written for students, researchers, and anyone curious about psychological science and how knowledge is produced.</p></div><section><h2>What I write about</h2><ul class="apd-topics"><li>Research methods, statistics, and scientific writing</li><li>Academic careers and international opportunities</li><li>Psychological science and critical thinking</li><li>Identity, wellbeing, and academic life</li><li>Readings and research resources</li></ul></section></div></section>
+```

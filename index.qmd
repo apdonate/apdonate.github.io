@@ -4,37 +4,51 @@ page-layout: full
 title-block: false
 description: "Clinical psychology, everyday-life processes, and mental health research"
 image: images/Myself_Defense.webp
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://anapdonate.com/">
+    <link rel="alternate" hreflang="pt-BR" href="https://anapdonate.com/index-pt.html">
+    <link rel="alternate" hreflang="es" href="https://anapdonate.com/index-es.html">
+    <link rel="alternate" hreflang="x-default" href="https://anapdonate.com/">
+pagetitle: "Ana Donate, PhD — Clinical psychologist and researcher"
 ---
 
-::: {.hero}
+```{=html}
+<section class="apd-home-editorial" aria-labelledby="apd-home-name">
+  <h1 class="apd-home-name" id="apd-home-name">Ana Donate, PhD</h1>
+  <div class="apd-home-masthead-rule" aria-hidden="true"></div>
+  <div class="apd-home-editorial-grid">
+    <figure class="apd-home-portrait">
+      <img src="images/Myself_Defense.webp" alt="Portrait of Ana Donate" width="892" height="1096" fetchpriority="high">
+    </figure>
+    <div class="apd-home-intro">
+      <h2 class="apd-home-statement">Psychological processes, measurement and change.</h2>
+      <p class="apd-home-affiliation">Clinical psychologist and postdoctoral researcher at the VIRTU Research Group, Psychiatric Center Copenhagen.</p>
+      <p class="apd-home-summary">I study how emotions, motivation and behaviour unfold in everyday life, and how understanding these processes can inform mental health research, assessment and interventions.</p>
+      <div class="apd-home-actions">
+        <a class="apd-home-primary" href="research.html">Explore research</a>
+        <a class="apd-home-cv" href="files/Ana_Donate_CV_2026.pdf">Curriculum vitae (PDF)</a>
+      </div>
+    </div>
+    <nav class="apd-home-agenda" aria-labelledby="apd-home-agenda-title">
+      <h2 id="apd-home-agenda-title">Research agenda</h2>
+      <ul>
+        <li><a href="research.html#daily-life-processes">Psychological processes in everyday life</a></li>
+        <li><a href="research.html#methodological-expertise">Psychological measurement &amp; quantitative methods</a></li>
+        <li><a href="research.html#intervention-outcomes">Interventions &amp; mental health outcomes</a></li>
+      </ul>
+    </nav>
+  </div>
+</section>
 
-:::: {.grid .hero-grid}
-
-::: {.g-col-7}
-
-<p class="hero-name">Ana Donate · Clinical psychologist · Postdoctoral researcher</p>
-
-# Understanding psychological processes and change in everyday life.
-
-I study how emotions, motivation, and behaviour vary within and between people, and what these patterns mean for mental health and psychological interventions. I am a clinical psychologist and postdoctoral researcher at the VIRTU Research Group, Psychiatric Center Copenhagen.
-
-
-::: {.hero-actions}
-[See my research](research.qmd){.btn .btn-primary}
-[About me](about.qmd){.btn .btn-outline}
-:::
-
-:::
-
-::: {.g-col-5}
-
-![](images/Myself_Defense.webp){.hero-photo alt="Portrait of Ana Donate"}
-
-:::
-
-::::
-
-:::
+<section class="home-newsletter apd-home-newsletter" aria-labelledby="home-newsletter-title">
+  <div>
+    <h2 id="home-newsletter-title">&amp; between papers</h2>
+    <p>Notes on science, research, and the human side of academic life.</p>
+  </div>
+  <a class="newsletter-light-link" href="between-papers.html">Explore the newsletter →</a>
+</section>
+```
 
 ::: {.home-projects}
 
@@ -48,23 +62,23 @@ I study how emotions, motivation, and behaviour vary within and between people, 
 
 :::: {.home-project-grid .home-two-projects}
 
-::::: {.home-project .home-project-pink}
+::::: {.home-project .home-project-blue}
 
-### ENGAGE · Daily life and psychosis
+### Psychological interventions and health outcomes
 
-Experience sampling, motivation, and everyday functioning.
+Postdoctoral research at VIRTU: clinical and functional outcomes and health-economic evaluation.
 
-[View project →](research.qmd#daily-life-and-schizophrenia){.home-project-link}
+[Explore research →](research.qmd#projects){.home-project-link}
 
 :::::
 
-::::: {.home-project .home-project-blue}
+::::: {.home-project .home-project-pink}
 
-### CHALLENGE · Avatar therapy
+### Cannabis use in daily life
 
-Psychological interventions, clinical outcomes, and health economics.
+Ongoing research collaborations on affect, emotion regulation, sleep and mental health.
 
-[View project →](research.qmd#challenge-avatar-therapy){.home-project-link}
+[Explore research →](research.qmd#cannabis-use-in-daily-life){.home-project-link}
 
 :::::
 
@@ -121,13 +135,3 @@ Psychological interventions, clinical outcomes, and health economics.
 ::::
 
 :::
-
-```{=html}
-<section class="home-newsletter" aria-labelledby="home-newsletter-title">
-  <div>
-    <h2 id="home-newsletter-title">&amp; between papers</h2>
-    <p>Notes on science, research, and the human side of academic life.</p>
-    <a class="newsletter-light-link" href="between-papers.html">Explore the newsletter →</a>
-  </div>
-</section>
-```

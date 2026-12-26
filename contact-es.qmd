@@ -1,95 +1,28 @@
 ---
 lang: es
-title: "Contacto"
+title: Contacto
 format:
   html:
     allow-html: true
+page-layout: full
+title-block: false
+description: Investigación, docencia y colaboración
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://anapdonate.com/contact.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://anapdonate.com/contact-pt.html">
+    <link rel="alternate" hreflang="es" href="https://anapdonate.com/contact-es.html">
+    <link rel="alternate" hreflang="x-default" href="https://anapdonate.com/contact.html">
 ---
 
-
-
-
 ```{=html}
-<div class="contact-stage">
-
-  <div class="contact-statement">
-
-    <p class="contact-eyebrow">
-      Ideas · Intercambio · Colaboración
-    </p>
-
-    <p class="contact-statement-text">
-      Algunas ideas son mejores cuando se exploran en conjunto.
-    </p>
-
-    <div class="contact-geometry" aria-hidden="true">
-      <span class="contact-square"></span>
-      <span class="contact-circle"></span>
-      <span class="contact-triangle"></span>
-    </div>
-
-  </div>
-
-  <div class="contact-action">
-
-    <p class="contact-action-label">
-      Ponte en contacto
-    </p>
-
-    <h2>
-      Investigación, docencia<br>
-      y colaboración
-    </h2>
-
-    <p>
-      Estoy abierta a propuestas de colaboración científica en salud mental, métodos longitudinales intensivos y medición psicológica, así como a invitaciones para conferencias, docencia, talleres y consultoría científica. Si compartimos intereses, ponte en contacto.
-    </p>
-
-    <p class="contact-address">
-      pauladonate [at] gmail.com
-    </p>
-
-    <a class="contact-email-button"
-       href="mailto:pauladonate@gmail.com">
+<section class="apd-page apd-contact">
+ <header class="apd-page-lead"><p class="apd-page-label">Contacto</p><h1>Investigación, docencia y colaboración</h1><p class="apd-deck">Estoy abierta a propuestas de colaboración científica en salud mental, métodos longitudinales intensivos y medición psicológica, así como a invitaciones para conferencias, docencia, talleres y consultoría científica. Si compartimos intereses, ponte en contacto.</p></header>
+ <div class="apd-contact-grid"><div class="apd-email-panel"><h2>Ponte en contacto</h2><p class="apd-email-address">pauladonate [at] gmail.com</p><a class="apd-button" href="mailto:pauladonate@gmail.com">
       Enviar un correo →
     </a>
 
   </div>
-
-</div>
-
-<nav class="contact-network" aria-label="Perfiles académicos">
-
-  <a href="https://scholar.google.com/citations?user=MC3Dc6UAAAAJ&hl=en"
-     target="_blank"
-     rel="noopener">
-    Google Scholar ↗
-  </a>
-
-  <a href="https://orcid.org/0000-0003-3048-3042"
-     target="_blank"
-     rel="noopener">
-    ORCID ↗
-  </a>
-
-  <a href="https://www.linkedin.com/in/anapdonate/"
-     target="_blank"
-     rel="noopener">
-    LinkedIn ↗
-  </a>
-
-<a href="https://www.instagram.com/draanapdonate/"
-   target="_blank"
-   rel="noopener">
-  Instagram ↗
-</a>
-
-<a href="https://research.regionh.dk/en/persons/ana-paula-goncalves-donate/"
-   target="_blank"
-   rel="noopener">
-  Institutional Profile ↗
-</a>
-
-</nav>
-
+ <section><h2>Perfiles académicos</h2><ul class="apd-profile-links"><li><a href="https://scholar.google.com/citations?user=MC3Dc6UAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></li><li><a href="https://orcid.org/0000-0003-3048-3042">ORCID <span aria-hidden="true">↗</span></a></li><li><a href="https://research.regionh.dk/en/persons/ana-paula-goncalves-donate/">Perfil institucional <span aria-hidden="true">↗</span></a></li><li><a href="https://www.linkedin.com/in/anapdonate/">LinkedIn <span aria-hidden="true">↗</span></a></li></ul></section><section><h2>Comunicación pública</h2><ul class="apd-profile-links"><li><a href="https://www.instagram.com/draanapdonate/">Instagram <span aria-hidden="true">↗</span></a></li><li><a href="https://substack.com/@andbetweenpapers">&amp; between papers <span aria-hidden="true">↗</span></a></li></ul></section></div>
+ </section>
 ```

@@ -68,12 +68,43 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
+<link rel="alternate" hreflang="en" href="https://anapdonate.com/about.html">
+<link rel="alternate" hreflang="pt-BR" href="https://anapdonate.com/about-pt.html">
+<link rel="alternate" hreflang="es" href="https://anapdonate.com/about-es.html">
+<link rel="alternate" hreflang="x-default" href="https://anapdonate.com/about.html">
+<style>
+/* About uses the same full-width Quarto container as Research and Publications. */
+.apd-about-v24, .apd-about-v24 * { box-sizing: border-box; min-width: 0; }
+.apd-about-v24 { width: 100%; max-width: none; margin: 0 0 2.5rem; }
+.apd-about-v24 .apd-about-header .apd-button { margin-top: 1.15rem; }
+.apd-about-v24 .apd-about-block { display: grid; grid-template-columns: minmax(0,.88fr) minmax(0,1.3fr); gap: 1rem 2rem; align-items: start; border-top: 1px solid rgba(21,21,23,.32); padding-top: 1.2rem; margin: 0 0 2.1rem; }
+.apd-about-v24 .apd-about-block h2 { font-size: clamp(1.45rem,2.4vw,1.9rem); line-height: 1.16; margin: 0; letter-spacing: -.025em; max-width: none; }
+.apd-about-v24 .apd-about-copy { min-width: 0; }
+.apd-about-v24 .apd-about-copy p { font-size: 1rem; line-height: 1.58; max-width: 78ch; margin: 0 0 .85rem; }
+.apd-about-v24 .apd-about-copy p:last-child { margin-bottom: 0; }
+.apd-about-v24 .apd-about-training { grid-column: 1 / -1; }
+.apd-about-v24 .apd-about-education-row { display: grid; grid-template-columns: minmax(0,.88fr) minmax(0,1.3fr); align-items: start; gap: .45rem 2rem; padding: 1rem 0 1rem .85rem; border-bottom: 1px solid rgba(21,21,23,.17); border-left: 3px solid var(--apd-blue,#2f1aca); margin: 0; }
+.apd-about-v24 .apd-about-education-row:nth-child(1) { border-left-color: var(--apd-red,#bb2531); }
+.apd-about-v24 .apd-about-education-row:nth-child(2) { border-left-color: var(--apd-pink,#ff14c2); }
+.apd-about-v24 .apd-about-education-row:nth-child(3) { border-left-color: var(--apd-blue,#2f1aca); }
+.apd-about-v24 .apd-about-education-row:last-child { border-bottom: none; }
+.apd-about-v24 .apd-about-education-meta { color: var(--apd-blue,#2f1aca); font-weight: 750; font-size: .88rem; line-height: 1.42; margin: .2rem 0 0; overflow-wrap: break-word; }
+.apd-about-v24 .apd-about-education-copy h3 { font-size: 1.25rem; line-height: 1.23; letter-spacing: -.01em; margin: 0 0 .4rem; overflow-wrap: break-word; }
+.apd-about-v24 .apd-about-education-copy p { font-size: 1rem; line-height: 1.5; margin: 0; max-width: 78ch; }
+.apd-about-v24 .apd-about-copy .apd-about-principle { border-left: 4px solid var(--apd-pink,#ff14c2); padding: .65rem 0 .65rem 1rem; margin: 1.15rem 0 0; font-family: var(--apd-serif,Georgia,serif); font-size: clamp(1.15rem,1.8vw,1.35rem); line-height: 1.42; color: var(--apd-black,#151517); }
+.apd-about-v24 .apd-about-links { border-top: 1px solid rgba(21,21,23,.32); padding-top: 1rem; display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; }
+.apd-about-v24 .apd-about-links a { font-weight: 700; }
+@media (max-width: 700px) {
+  .apd-about-v24 .apd-about-block, .apd-about-v24 .apd-about-education-row { grid-template-columns: minmax(0,1fr); gap: .55rem; }
+  .apd-about-v24 .apd-about-block { padding-top: 1rem; margin-bottom: 1.5rem; }
+}
+</style>
 
 
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed fullcontent">
+<body class="nav-fixed">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -136,12 +167,12 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -155,7 +186,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page">
 
     
   
@@ -167,76 +198,69 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="about-hero">
-  <div class="about-hero-main">
-    <p class="about-kicker">Psicóloga clínica · Investigadora · Educadora</p>
-    <p class="about-lead">De São Paulo a Copenhague.</p>
-    <p class="about-introduction">Soy psicóloga clínica brasileña e investigadora posdoctoral en el grupo VIRTU, Psychiatric Center Copenhagen. Mi trayectoria profesional conecta la práctica clínica, la investigación científica, la docencia y la aplicación del conocimiento científico en distintos contextos culturales e institucionales.</p>
-    <nav class="about-hero-cv" aria-label="Currículum">
-      <a class="about-action-secondary" href="files/Ana_Donate_CV_2026.pdf">Descargar CV completo · PDF →</a>
-    </nav>
-  </div>
-  <div class="about-question">
-    <p class="about-question-label">Una pregunta que ha orientado mi trabajo</p>
-    <p>¿Por qué las personas suelen comprender lo que necesitan cambiar, pero tienen dificultades para cambiar lo que ocurre en su vida cotidiana?</p>
-  </div>
-</div>
-
-<section class="about-origin">
-  <div class="about-origin-marker" aria-hidden="true"><i></i></div>
-  <div class="about-origin-copy">
-    <h2 class="anchored">De la práctica clínica a la investigación</h2>
-    <p>Mi formación clínica y mi trabajo con adultos me enseñaron que las dificultades psicológicas rara vez ocurren de forma aislada. En lugar de encajar perfectamente en categorías, suelen implicar procesos emocionales, conductuales y contextuales interconectados.</p>
-    <p>Completé formación de posgrado en terapia cognitivo-conductual y he trabajado con intervenciones psicológicas individualizadas e informadas por la evidencia. Esta experiencia clínica sigue orientando las preguntas de mi investigación.</p>
-  </div>
-</section>
-
-<section class="about-development">
-  <header class="about-section-heading">
-    <h2 class="anchored">Formación académica</h2>
+<div class="apd-page apd-about-v24">
+  <header class="apd-page-lead apd-about-header">
+    <p class="apd-page-label">Sobre mí</p>
+    <h1>De São Paulo a Copenhague.</h1>
+    <p class="apd-deck">Soy psicóloga clínica brasileña, especialista en terapia cognitivo-conductual (TCC) e investigadora posdoctoral en el grupo VIRTU, Psychiatric Center Copenhagen. Mi trayectoria profesional conecta la práctica clínica, la investigación científica, la docencia y la aplicación del conocimiento científico en distintos contextos culturales e institucionales.</p>
+    <a class="apd-button" href="files/Ana_Donate_CV_2026.pdf">Descargar CV completo · PDF →</a>
   </header>
-  <div class="about-development-grid">
-    <article class="about-development-item about-development-blue">
-      <p class="about-development-place">2010–2015 · Psicología</p>
-      <h3 class="anchored">Universidade Presbiteriana Mackenzie</h3>
-      <p>Grado en Psicología, Brasil. Investigaciones iniciales en neurociencia social y cognitiva.</p>
-    </article>
-    <article class="about-development-item about-development-pink">
-      <p class="about-development-place">2019–2021 · Máster en Psicobiología</p>
-      <h3 class="anchored">Universidade Federal de São Paulo</h3>
-      <p>Investigación clínica sobre consumo de sustancias, impulsividad y prevención de recaídas basada en mindfulness.</p>
-    </article>
-    <article class="about-development-item about-development-red">
-      <p class="about-development-place">2023–2026 · PhD</p>
-      <h3 class="anchored">Aarhus University</h3>
-      <p>Psicología y Ciencias del Comportamiento. Investigación doctoral en el Centre for Alcohol and Drug Research, con estancia de investigación en Erasmus University Rotterdam (2024–2025).</p>
-    </article>
-  </div>
-</section>
 
-<section class="about-premise">
-  <p class="about-premise-label">Un principio que conecta mi trabajo</p>
-  <p class="about-premise-text">La Psicología debe ser metodológicamente responsable, clínicamente útil y atenta a los contextos en los que viven las personas.</p>
-</section>
+  <section class="apd-about-block">
+    <h2 class="anchored">De la práctica clínica a la investigación</h2>
+    <div class="apd-about-copy">
+      <p>Mi formación clínica y mi trabajo con adultos me enseñaron que las dificultades psicológicas rara vez ocurren de forma aislada. En lugar de encajar perfectamente en categorías, suelen implicar procesos emocionales, conductuales y contextuales interconectados.</p>
+<p>En la práctica clínica, he trabajado con intervenciones psicológicas individualizadas e informadas por la evidencia. Esta experiencia sigue orientando una pregunta central de mi trabajo: ¿por qué saber qué necesitamos cambiar no siempre es suficiente para que el cambio ocurra en la vida cotidiana?</p>
+    </div>
+  </section>
 
-<div class="about-approach">
-  <div class="about-approach-main">
+  <section class="apd-about-block">
+    <h2 class="anchored">Formación académica</h2>
+    <div class="apd-about-training">
+      <div class="apd-about-education-row">
+      <p class="apd-about-education-meta">2023–2026 · PhD</p>
+      <div class="apd-about-education-copy">
+        <h3 class="anchored">Aarhus University</h3>
+        <p>Psicología y Ciencias del Comportamiento. Investigación doctoral en el Centre for Alcohol and Drug Research, con estancia de investigación en Erasmus University Rotterdam (2024–2025).</p>
+      </div>
+    </div>
+<div class="apd-about-education-row">
+      <p class="apd-about-education-meta">2019–2021 · Máster en Psicobiología</p>
+      <div class="apd-about-education-copy">
+        <h3 class="anchored">Universidade Federal de São Paulo</h3>
+        <p>Investigación clínica sobre consumo de sustancias, impulsividad y prevención de recaídas basada en mindfulness.</p>
+      </div>
+    </div>
+<div class="apd-about-education-row">
+      <p class="apd-about-education-meta">2015–2016 · Especialización en TCC</p>
+      <div class="apd-about-education-copy">
+        <h3 class="anchored">CTC Veda / Brazil</h3>
+        <p>Formación de posgrado en terapia cognitivo-conductual (TCC). Monografía sobre meditación mindfulness y procesos de mantenimiento de los trastornos de ansiedad.</p>
+      </div>
+    </div>
+<div class="apd-about-education-row">
+      <p class="apd-about-education-meta">2010–2015 · Psicología</p>
+      <div class="apd-about-education-copy">
+        <h3 class="anchored">Universidade Presbiteriana Mackenzie</h3>
+        <p>Grado en Psicología, Brasil. Investigaciones iniciales en neurociencia social y cognitiva.</p>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="apd-about-block">
     <h2 class="anchored">Docencia, servicio académico y sociedad</h2>
-    <p>He impartido docencia sobre intervenciones psicológicas, consumo de sustancias, métodos de investigación y estadística en distintos niveles de formación académica y profesional en Brasil y Dinamarca.</p>
-    <p>Mi labor académica incluye la mentoría de investigadores que inician su carrera y la contribución a iniciativas de prevención del consumo de sustancias informadas por la evidencia, a través de CRIA CIÊNCIA, en Brasil. Valoro la investigación que pueda orientar políticas públicas, formación profesional y prácticas de salud mental, sin perder de vista los contextos sociales y culturales.</p>
-  </div>
-  <div class="about-measurement">
-    <p class="about-measurement-label">Más allá del CV formal</p>
-    <p>Me interesa hacer los métodos científicos más accesibles y crear espacios para conversar sobre incertidumbre, formación y las realidades de la vida académica.</p>
-    <a href="between-papers-es.html">&amp; between papers →</a>
-  </div>
-</div>
+    <div class="apd-about-copy">
+      <p>He impartido docencia sobre intervenciones psicológicas, consumo de sustancias, métodos de investigación y estadística en distintos niveles de formación académica y profesional en Brasil y Dinamarca.</p>
+<p>Mi labor académica incluye la mentoría de investigadores que inician su carrera y la contribución a iniciativas de prevención del consumo de sustancias informadas por la evidencia, a través de CRIA CIÊNCIA, en Brasil. Valoro la investigación que pueda orientar políticas públicas, formación profesional y prácticas de salud mental, sin perder de vista los contextos sociales y culturales.</p>
+<p class="apd-about-principle">La Psicología debe ser metodológicamente responsable, clínicamente útil y atenta a los contextos en los que viven las personas.</p>
+    </div>
+  </section>
 
-<nav class="about-actions" aria-label="Más información">
-  <a class="about-action-primary" href="files/Ana_Donate_CV_2026.pdf">Descargar CV · PDF →</a>
-  <a class="about-action-secondary" href="research-es.html">Explora mi investigación →</a>
-  <a class="about-action-text" href="contact-es.html">Contacto →</a>
+  <nav class="apd-about-links" aria-label="Más información"><a class="apd-text-link" href="research-es.html">Explora mi investigación →</a>
+  <a class="apd-text-link" href="contact-es.html">Contacto →</a>
 </nav>
+</div>
 
 
 
@@ -291,7 +315,7 @@ ul.task-list li input[type="checkbox"] {
       if (code===lang) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
       // Preserve stable deep links to research projects across languages.
       a.addEventListener('click', () => {
-        if (/^#(?:projects|daily-life-and-schizophrenia|challenge-avatar-therapy|cannabis-use-in-daily-life|substance-use-impulsivity-and-mindfulness-meditation|social-exclusion-and-affective-responses)$/.test(location.hash)) a.href=href+location.hash;
+        if (/^#(?:projects|daily-life-processes|methodological-expertise|intervention-outcomes|articles|preprints|theses|chapters|daily-life-and-schizophrenia|challenge-avatar-therapy|cannabis-use-in-daily-life|substance-use-impulsivity-and-mindfulness-meditation|social-exclusion-and-affective-responses)$/.test(location.hash)) a.href=href+location.hash;
       });
     } else {
       let dest;

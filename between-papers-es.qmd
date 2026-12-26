@@ -1,23 +1,20 @@
 ---
 lang: es
-title: "& between papers"
+title: '& between papers'
 toc: false
+page-layout: full
+title-block: false
+description: Sobre ciencia, investigación y el lado humano de la vida académica.
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://anapdonate.com/between-papers.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://anapdonate.com/between-papers-pt.html">
+    <link rel="alternate" hreflang="es" href="https://anapdonate.com/between-papers-es.html">
+    <link rel="alternate" hreflang="x-default" href="https://anapdonate.com/between-papers.html">
 ---
 
-*Sobre ciencia, investigación y el lado humano de la vida académica.*
-
-**Por Ana Paula Donate, quarto renderPhD**
-
-Un boletín sobre la formación y la trayectoria de quienes se dedican a la investigación. Un espacio para reflexionar sobre los métodos científicos, la escritura académica, la incertidumbre, la identidad y los desafíos de la vida académica.
-
-Dirigido a estudiantes, investigadores y todas aquellas personas interesadas en la ciencia psicológica y en cómo se produce el conocimiento.
-
-## Sobre qué escribo
-
-- Métodos de investigación, estadística y escritura científica
-- Carrera académica y oportunidades internacionales
-- Ciencia psicológica y pensamiento crítico
-- Identidad, bienestar y vida académica
-- Lecturas y recursos para la investigación
-
-[Leer en Substack ↗](https://substack.com/@andbetweenpapers){.btn .btn-primary}
+```{=html}
+<section class="apd-page apd-newsletter">
+ <header class="apd-news-masthead"><p class="apd-page-label">Boletín</p><h1>&amp; between papers.</h1><p class="apd-news-tagline">Sobre ciencia, investigación y el lado humano de la vida académica.</p><p class="apd-news-byline">Por Ana Paula Donate, PhD</p><a class="apd-button apd-button-light" href="https://substack.com/@andbetweenpapers">Leer en Substack ↗</a></header>
+ <div class="apd-news-content"><div class="apd-longform"><p>Un boletín sobre la formación y la trayectoria de quienes se dedican a la investigación. Un espacio para reflexionar sobre los métodos científicos, la escritura académica, la incertidumbre, la identidad y los desafíos de la vida académica.</p><p>Dirigido a estudiantes, investigadores y todas aquellas personas interesadas en la ciencia psicológica y en cómo se produce el conocimiento.</p></div><section><h2>Sobre qué escribo</h2><ul class="apd-topics"><li>Métodos de investigación, estadística y escritura científica</li><li>Carrera académica y oportunidades internacionales</li><li>Ciencia psicológica y pensamiento crítico</li><li>Identidad, bienestar y vida académica</li><li>Lecturas y recursos para la investigación</li></ul></section></div></section>
+```

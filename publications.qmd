@@ -1,40 +1,54 @@
 ---
-title: "Publications"
-description: "Peer-reviewed articles, preprints, theses, and book chapters"
+title: Publications
+description: Peer-reviewed articles, preprints, theses, and book chapters
+page-layout: full
+title-block: false
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://anapdonate.com/publications.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://anapdonate.com/publications-pt.html">
+    <link rel="alternate" hreflang="es" href="https://anapdonate.com/publications-es.html">
+    <link rel="alternate" hreflang="x-default" href="https://anapdonate.com/publications.html">
 ---
 
-<p class="publications-intro">
-My research outputs span affect, emotion regulation, substance use, intensive longitudinal methods, and clinical psychological science. For my latest publications, see my <a href="https://scholar.google.com/citations?user=MC3Dc6UAAAAJ&amp;hl=en">Google Scholar profile</a>.
-</p>
+```{=html}
+<section class="apd-page apd-publications">
+ <header class="apd-page-lead"><h1>Publications</h1><p class="apd-deck">My research outputs span affect, emotion regulation, substance use, intensive longitudinal methods, and clinical psychological science. For my latest publications, see my <a href="https://scholar.google.com/citations?user=MC3Dc6UAAAAJ&amp;hl=en">Google Scholar profile</a>.</p></header>
+ <nav class="apd-publication-nav" aria-label="Publications"><a href="#articles">Peer-reviewed articles</a><a href="#preprints">Preprints and protocols</a><a href="#theses">Theses and dissertations</a><a href="#chapters">Book chapters</a><a href="https://orcid.org/0000-0003-3048-3042">ORCID ↗</a></nav></section>
+```
 
-::: {.full-publication-section}
+::: {.apd-publication-body}
+
+:::: {#articles .full-publication-section}
 
 ## Peer-reviewed articles
 
 {{< include _shared/_articles.qmd >}}
 
-:::
+::::
 
-::: {.full-publication-section}
+:::: {#preprints .full-publication-section}
 
 ## Preprints and protocols
 
 {{< include _shared/_preprints.qmd >}}
 
-:::
+::::
 
-::: {.full-publication-section}
+:::: {#theses .full-publication-section}
 
 ## Theses and dissertations
 
 {{< include _shared/_theses.qmd >}}
 
-:::
+::::
 
-::: {.full-publication-section}
+:::: {#chapters .full-publication-section}
 
 ## Book chapters
 
 {{< include _shared/_chapters.qmd >}}
+
+::::
 
 :::

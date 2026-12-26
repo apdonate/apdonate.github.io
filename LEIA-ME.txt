@@ -1,0 +1,8 @@
+APD · Research + Home v2.5
+
+Substitua somente os seis arquivos .qmd (index e research, nos três idiomas).
+Não altere a pasta .git, styles.css, _quarto.yml, ou as páginas About v2.4.
+Research: substitui os projetos ENGAGE e CHALLENGE pela apresentação aprovada do pós-doutorado; mantém a colaboração sobre cannabis e pesquisas anteriores.
+Home: substitui os dois projetos por dois destaques de pesquisa existentes: intervenções psicológicas (VIRTU) e cannabis (colaborações).
+Os links e âncoras de pesquisa foram verificados com Pandoc.
+Execute quarto preview e confira antes de publicar.

@@ -5,37 +5,51 @@ page-layout: full
 title-block: false
 description: "Psicología clínica, procesos de la vida cotidiana e investigación en salud mental"
 image: images/Myself_Defense.webp
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://anapdonate.com/">
+    <link rel="alternate" hreflang="pt-BR" href="https://anapdonate.com/index-pt.html">
+    <link rel="alternate" hreflang="es" href="https://anapdonate.com/index-es.html">
+    <link rel="alternate" hreflang="x-default" href="https://anapdonate.com/">
+pagetitle: "Ana Donate, PhD — Psicóloga clínica e investigadora"
 ---
 
-::: {.hero}
+```{=html}
+<section class="apd-home-editorial" aria-labelledby="apd-home-name">
+  <h1 class="apd-home-name" id="apd-home-name">Ana Donate, PhD</h1>
+  <div class="apd-home-masthead-rule" aria-hidden="true"></div>
+  <div class="apd-home-editorial-grid">
+    <figure class="apd-home-portrait">
+      <img src="images/Myself_Defense.webp" alt="Retrato de Ana Donate" width="892" height="1096" fetchpriority="high">
+    </figure>
+    <div class="apd-home-intro">
+      <h2 class="apd-home-statement">Procesos psicológicos, medición y cambio.</h2>
+      <p class="apd-home-affiliation">Psicóloga clínica e investigadora posdoctoral en el grupo de investigación VIRTU, Psychiatric Center Copenhagen.</p>
+      <p class="apd-home-summary">Investigo cómo se manifiestan las emociones, la motivación y la conducta en la vida cotidiana, y cómo comprender estos procesos puede contribuir a la investigación en salud mental, la evaluación psicológica y las intervenciones.</p>
+      <div class="apd-home-actions">
+        <a class="apd-home-primary" href="research-es.html">Explora la investigación</a>
+        <a class="apd-home-cv" href="files/Ana_Donate_CV_2026.pdf">Currículum (PDF)</a>
+      </div>
+    </div>
+    <nav class="apd-home-agenda" aria-labelledby="apd-home-agenda-title">
+      <h2 id="apd-home-agenda-title">Líneas de investigación</h2>
+      <ul>
+        <li><a href="research-es.html#daily-life-processes">Procesos psicológicos en la vida cotidiana</a></li>
+        <li><a href="research-es.html#methodological-expertise">Medición psicológica y métodos cuantitativos</a></li>
+        <li><a href="research-es.html#intervention-outcomes">Intervenciones y resultados en salud mental</a></li>
+      </ul>
+    </nav>
+  </div>
+</section>
 
-:::: {.grid .hero-grid}
-
-::: {.g-col-7}
-
-<p class="hero-name">Ana Donate · Psicóloga clínica · Investigadora posdoctoral</p>
-
-# Comprender los procesos psicológicos y el cambio en la vida cotidiana.
-
-Investigo cómo las emociones, la motivación y la conducta varían dentro de cada persona y entre personas, y qué significan estos patrones para la salud mental y las intervenciones psicológicas. Soy psicóloga clínica e investigadora posdoctoral en el grupo VIRTU, Psychiatric Center Copenhagen.
-
-
-::: {.hero-actions}
-[Conoce mi investigación](research-es.qmd){.btn .btn-primary}
-[Sobre mí](about-es.qmd){.btn .btn-outline}
-:::
-
-:::
-
-::: {.g-col-5}
-
-![](images/Myself_Defense.webp){.hero-photo alt="Retrato de Ana Donate"}
-
-:::
-
-::::
-
-:::
+<section class="home-newsletter apd-home-newsletter" aria-labelledby="home-newsletter-title">
+  <div>
+    <h2 id="home-newsletter-title">&amp; between papers</h2>
+    <p>Reflexiones sobre ciencia, investigación y el lado humano de la vida académica.</p>
+  </div>
+  <a class="newsletter-light-link" href="between-papers-es.html">Explora el boletín →</a>
+</section>
+```
 
 ::: {.home-projects}
 
@@ -49,23 +63,23 @@ Investigo cómo las emociones, la motivación y la conducta varían dentro de ca
 
 :::: {.home-project-grid .home-two-projects}
 
-::::: {.home-project .home-project-pink}
+::::: {.home-project .home-project-blue}
 
-### ENGAGE · Vida cotidiana y psicosis
+### Intervenciones psicológicas y resultados en salud
 
-Muestreo de experiencias, motivación y funcionamiento cotidiano.
+Investigación posdoctoral en VIRTU: resultados clínicos y funcionales y evaluación económica en salud.
 
-[Ver proyecto →](research-es.qmd#daily-life-and-schizophrenia){.home-project-link}
+[Explora la investigación →](research-es.qmd#projects){.home-project-link}
 
 :::::
 
-::::: {.home-project .home-project-blue}
+::::: {.home-project .home-project-pink}
 
-### CHALLENGE · Terapia con avatares
+### Consumo de cannabis en la vida cotidiana
 
-Intervenciones psicológicas, resultados clínicos y economía de la salud.
+Colaboraciones de investigación en curso sobre afecto, regulación emocional, sueño y salud mental.
 
-[Ver proyecto →](research-es.qmd#challenge-avatar-therapy){.home-project-link}
+[Explora la investigación →](research-es.qmd#cannabis-use-in-daily-life){.home-project-link}
 
 :::::
 
@@ -122,13 +136,3 @@ Intervenciones psicológicas, resultados clínicos y economía de la salud.
 ::::
 
 :::
-
-```{=html}
-<section class="home-newsletter" aria-labelledby="home-newsletter-title">
-  <div>
-    <h2 id="home-newsletter-title">&amp; between papers</h2>
-    <p>Reflexiones sobre ciencia, investigación y el lado humano de la vida académica.</p>
-    <a class="newsletter-light-link" href="between-papers-es.html">Explora el boletín →</a>
-  </div>
-</section>
-```

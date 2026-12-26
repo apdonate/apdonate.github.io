@@ -1,41 +1,55 @@
 ---
 lang: es
-title: "Publicaciones"
-description: "Artículos revisados por pares, preprints, tesis y capítulos de libros"
+title: Publicaciones
+description: Artículos revisados por pares, preprints, tesis y capítulos de libros
+page-layout: full
+title-block: false
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://anapdonate.com/publications.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://anapdonate.com/publications-pt.html">
+    <link rel="alternate" hreflang="es" href="https://anapdonate.com/publications-es.html">
+    <link rel="alternate" hreflang="x-default" href="https://anapdonate.com/publications.html">
 ---
 
-<p class="publications-intro">
-Mis publicaciones abarcan afecto, regulación emocional, consumo de sustancias, métodos longitudinales intensivos y ciencia psicológica clínica. Para consultar mis publicaciones más recientes, visita mi <a href="https://scholar.google.com/citations?user=MC3Dc6UAAAAJ&amp;hl=en">perfil en Google Scholar</a>.
-</p>
+```{=html}
+<section class="apd-page apd-publications">
+ <header class="apd-page-lead"><h1>Publicaciones</h1><p class="apd-deck">Mis publicaciones abarcan afecto, regulación emocional, consumo de sustancias, métodos longitudinales intensivos y ciencia psicológica clínica. Para consultar mis publicaciones más recientes, visita mi <a href="https://scholar.google.com/citations?user=MC3Dc6UAAAAJ&amp;hl=en">perfil en Google Scholar</a>.</p></header>
+ <nav class="apd-publication-nav" aria-label="Publicaciones"><a href="#articles">Artículos revisados por pares</a><a href="#preprints">Preprints y protocolos</a><a href="#theses">Tesis y disertaciones</a><a href="#chapters">Capítulos de libros</a><a href="https://orcid.org/0000-0003-3048-3042">ORCID ↗</a></nav></section>
+```
 
-::: {.full-publication-section}
+::: {.apd-publication-body}
+
+:::: {#articles .full-publication-section}
 
 ## Artículos revisados por pares
 
 {{< include _shared/_articles.qmd >}}
 
-:::
+::::
 
-::: {.full-publication-section}
+:::: {#preprints .full-publication-section}
 
 ## Preprints y protocolos
 
 {{< include _shared/_preprints.qmd >}}
 
-:::
+::::
 
-::: {.full-publication-section}
+:::: {#theses .full-publication-section}
 
 ## Tesis y disertaciones
 
 {{< include _shared/_theses.qmd >}}
 
-:::
+::::
 
-::: {.full-publication-section}
+:::: {#chapters .full-publication-section}
 
 ## Capítulos de libros
 
 {{< include _shared/_chapters.qmd >}}
+
+::::
 
 :::

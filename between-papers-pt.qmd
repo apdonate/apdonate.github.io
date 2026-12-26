@@ -1,23 +1,20 @@
 ---
 lang: pt-BR
-title: "& between papers"
+title: '& between papers'
 toc: false
+page-layout: full
+title-block: false
+description: Sobre ciência, pesquisa e o lado humano da vida acadêmica.
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://anapdonate.com/between-papers.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://anapdonate.com/between-papers-pt.html">
+    <link rel="alternate" hreflang="es" href="https://anapdonate.com/between-papers-es.html">
+    <link rel="alternate" hreflang="x-default" href="https://anapdonate.com/between-papers.html">
 ---
 
-*Sobre ciência, pesquisa e o lado humano da vida acadêmica.*
-
-**Por Ana Paula Donate, PhD**
-
-Uma newsletter sobre tornar-se e ser pesquisador — explorando métodos científicos, escrita acadêmica, incerteza, identidade e a experiência cotidiana da vida acadêmica.
-
-Para estudantes, pesquisadores e pessoas interessadas em ciência psicológica e em como o conhecimento é produzido.
-
-## Sobre o que escrevo
-
-- Métodos de pesquisa, estatística e escrita científica
-- Carreira acadêmica e oportunidades internacionais
-- Ciência psicológica e pensamento crítico
-- Identidade, bem-estar e vida acadêmica
-- Leituras e recursos para pesquisa
-
-[Leia no Substack ↗](https://substack.com/@andbetweenpapers){.btn .btn-primary}
+```{=html}
+<section class="apd-page apd-newsletter">
+ <header class="apd-news-masthead"><p class="apd-page-label">Newsletter</p><h1>&amp; between papers.</h1><p class="apd-news-tagline">Sobre ciência, pesquisa e o lado humano da vida acadêmica.</p><p class="apd-news-byline">Por Ana Paula Donate, PhD</p><a class="apd-button apd-button-light" href="https://substack.com/@andbetweenpapers">Leia no Substack ↗</a></header>
+ <div class="apd-news-content"><div class="apd-longform"><p>Uma newsletter sobre tornar-se e ser pesquisador — explorando métodos científicos, escrita acadêmica, incerteza, identidade e a experiência cotidiana da vida acadêmica.</p><p>Para estudantes, pesquisadores e pessoas interessadas em ciência psicológica e em como o conhecimento é produzido.</p></div><section><h2>Sobre o que escrevo</h2><ul class="apd-topics"><li>Métodos de pesquisa, estatística e escrita científica</li><li>Carreira acadêmica e oportunidades internacionais</li><li>Ciência psicológica e pensamento crítico</li><li>Identidade, bem-estar e vida acadêmica</li><li>Leituras e recursos para pesquisa</li></ul></section></div></section>
+```

@@ -48,7 +48,7 @@
       if (code===lang) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
       // Preserve stable deep links to research projects across languages.
       a.addEventListener('click', () => {
-        if (/^#(?:projects|daily-life-and-schizophrenia|challenge-avatar-therapy|cannabis-use-in-daily-life|substance-use-impulsivity-and-mindfulness-meditation|social-exclusion-and-affective-responses)$/.test(location.hash)) a.href=href+location.hash;
+        if (/^#(?:projects|daily-life-processes|methodological-expertise|intervention-outcomes|articles|preprints|theses|chapters|daily-life-and-schizophrenia|challenge-avatar-therapy|cannabis-use-in-daily-life|substance-use-impulsivity-and-mindfulness-meditation|social-exclusion-and-affective-responses)$/.test(location.hash)) a.href=href+location.hash;
       });
     } else {
       let dest;

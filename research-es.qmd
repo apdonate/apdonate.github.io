@@ -1,136 +1,45 @@
 ---
 lang: es
-title: "Investigación"
-description: "Afecto, autorregulación, psicosis, consumo de sustancias y evaluación de intervenciones"
+title: Investigación
+description: Afecto, autorregulación, psicosis, consumo de sustancias y evaluación
+  de intervenciones
+page-layout: full
+title-block: false
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://anapdonate.com/research.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://anapdonate.com/research-pt.html">
+    <link rel="alternate" hreflang="es" href="https://anapdonate.com/research-es.html">
+    <link rel="alternate" hreflang="x-default" href="https://anapdonate.com/research.html">
 ---
 
-::: {.research-intro}
-
-<p class="research-lead">
-¿Cómo se desarrollan y cambian los procesos psicológicos en la vida cotidiana?
-</p>
-
-Mi agenda de investigación a largo plazo integra la psicología clínica, los métodos longitudinales intensivos y la medición psicológica para comprender cómo las dificultades de salud mental persisten o cambian en la vida cotidiana. Una pregunta central es cómo distinguir la variación entre personas de los cambios dentro de cada persona, y cómo esta distinción puede orientar la evaluación y las intervenciones.
-
-:::
-
-::: {.research-model}
-
-<h2 class="research-section-label">Mi agenda de investigación</h2>
-
-:::: {.research-model-flow}
-
-::::: {.model-node}
-
-<span class="model-shape model-square"></span>
-
-<p class="model-stage">Punto de partida</p>
-
-### Vulnerabilidades
-
-¿Qué difiere entre las personas?
-
-<p>Regulación emocional, impulsividad, motivos y experiencias previas.</p>
-
-:::::
-
-<div class="model-arrow">→</div>
-
-::::: {.model-node}
-
-<span class="model-shape model-circle"></span>
-
-<p class="model-stage">En la vida cotidiana</p>
-
-### Procesos cotidianos
-
-¿Qué ocurre dentro de cada persona?
-
-<p>Afecto, motivación, contexto, conducta y autorregulación a lo largo del tiempo.</p>
-
-:::::
-
-<div class="model-arrow">→</div>
-
-::::: {.model-node}
-
-<span class="model-shape model-triangle"></span>
-
-<p class="model-stage">A lo largo del tiempo</p>
-
-### Resultados y cambio
-
-¿Por qué importa?
-
-<p>Sueño, salud mental, funcionamiento y respuestas a las intervenciones.</p>
-
-:::::
-
-::::
-
-Las flechas organizan tres preguntas de investigación complementarias; no implican una única trayectoria causal ni una relación causal establecida. Mi objetivo es desarrollar enfoques más sensibles al contexto para la medición, la comprensión de la variabilidad individual y la evaluación del cambio clínico y funcional.
-
-:::
-
-::: {.research-methods-summary}
-
-## Experiencia metodológica
-
-<div class="research-methods-compact">
-
-<div>
-<h3>Dinámica de la vida cotidiana</h3>
-<p>Muestreo de experiencias (ESM/EMA), diseños longitudinales intensivos y modelización multinivel e intraindividual.</p>
-</div>
-
-<div>
-<h3>Medición</h3>
-<p>Psicometría, adaptación transcultural y evaluación de constructos psicológicos.</p>
-</div>
-
-<div>
-<h3>Evaluación de intervenciones</h3>
-<p>Ensayos clínicos, resultados longitudinales y flujos analíticos reproducibles en R, con un interés creciente en la evaluación económica en salud.</p>
-</div>
-
-</div>
-
-:::
-
 ```{=html}
-<section class="research-project-section" id="projects" aria-labelledby="current-research-heading">
-  <h2 id="current-research-heading">Proyectos y colaboraciones actuales</h2>
-  <div class="research-projects-list">
-    <article class="research-project-entry accent-pink" id="daily-life-and-schizophrenia">
-      <h3>ENGAGE · Vida cotidiana y psicosis</h3>
-      <p class="research-project-meta">Investigadora posdoctoral · Grupo VIRTU, Psychiatric Center Copenhagen</p>
-      <p>Investigación mediante muestreo de experiencias sobre las relaciones entre motivación, actividades cotidianas, afecto, contexto social y funcionamiento diario en personas con psicosis.</p>
+<section class="apd-page apd-research">
+ <header class="apd-page-lead"><p class="apd-page-label">Investigación</p><h1>¿Cómo se desarrollan y cambian los procesos psicológicos en la vida cotidiana?</h1><p class="apd-deck">Mi agenda de investigación a largo plazo integra la psicología clínica, los métodos longitudinales intensivos y la medición psicológica para comprender cómo las dificultades de salud mental persisten o cambian en la vida cotidiana. Una pregunta central es cómo distinguir la variación entre personas de los cambios dentro de cada persona, y cómo esta distinción puede orientar la evaluación y las intervenciones.</p></header>
+ <section class="apd-section"><div class="apd-section-head"><h2>Agenda de investigación</h2></div><div class="apd-agenda-grid"><article class="apd-agenda-item" id="daily-life-processes"><span id="daily-life-and-schizophrenia" class="apd-anchor" aria-hidden="true"></span><span id="processos-cotidianos" class="apd-anchor" aria-hidden="true"></span><span id="procesos-cotidianos" class="apd-anchor" aria-hidden="true"></span><h3>Procesos psicológicos en la vida cotidiana</h3><p class="apd-agenda-question">¿Cómo varían las emociones, la motivación y la conducta a lo largo del tiempo y entre contextos?</p><p>Afecto, regulación emocional, motivación, consumo de sustancias y psicosis; muestreo de experiencias (ESM/EMA) y modelización longitudinal intensiva.</p></article><article class="apd-agenda-item" id="methodological-expertise"><span id="experiência-metodológica" class="apd-anchor" aria-hidden="true"></span><span id="experiencia-metodológica" class="apd-anchor" aria-hidden="true"></span><h3>Medición psicológica y métodos cuantitativos</h3><p class="apd-agenda-question">¿Cómo medir los fenómenos psicológicos de forma sensible a la variabilidad individual y al cambio?</p><p>Psicometría, adaptación transcultural, validez, modelos multinivel, análisis intraindividual e investigación reproducible en R.</p></article><article class="apd-agenda-item" id="intervention-outcomes"><h3>Intervenciones y resultados en salud mental</h3><p class="apd-agenda-question">¿Cómo pueden las intervenciones mejorar los resultados clínicos y funcionales, y qué implicaciones tienen para los sistemas de salud?</p><p>Ensayos clínicos, seguimiento longitudinal y evaluación económica en salud, incluidos el funcionamiento y la utilización de recursos.</p></article></div></section>
+ <section class="apd-section" id="projects"><div class="apd-section-head"><h2>Investigaciones y colaboraciones actuales</h2></div><div class="apd-project-list"><article class="apd-project-item" id="challenge-avatar-therapy">
+      <h3>Grupo VIRTU · Psychiatric Center Copenhagen</h3>
+      <p class="research-project-meta">Investigadora posdoctoral</p>
+      <p>Mi investigación posdoctoral actual se centra en la evaluación de intervenciones psicológicas en condiciones de salud mental y del neurodesarrollo, incluidas la psicosis, el autismo y los trastornos de la conducta alimentaria, con énfasis en los resultados clínicos y funcionales y la evaluación económica en salud.</p>
     </article>
-    <article class="research-project-entry accent-blue" id="challenge-avatar-therapy">
-      <h3>CHALLENGE · Terapia con avatares</h3>
-      <p class="research-project-meta">Investigadora posdoctoral · Grupo VIRTU, Psychiatric Center Copenhagen</p>
-      <p>Evaluación de terapia de realidad virtual con avatares para alucinaciones auditivas verbales persistentes, con énfasis en resultados clínicos y funcionales, evaluación económica en salud y seguimiento a largo plazo.</p>
-    </article>
-    <article class="research-project-entry accent-red" id="cannabis-use-in-daily-life">
+    <article class="apd-project-item" id="cannabis-use-in-daily-life">
       <h3>Consumo de cannabis en la vida cotidiana</h3>
       <p class="research-project-meta">Investigación doctoral (2023–2026) · Colaboradora de investigación, Centre for Alcohol and Drug Research, Aarhus University</p>
       <p>Investigación doctoral y colaboraciones en curso sobre consumo de cannabis, afecto, regulación emocional, sueño y salud mental, integrando enfoques interindividuales y longitudinales intensivos.</p>
       <a href="publications-es.html">Publicaciones relacionadas →</a>
     </article>
-  </div>
-  <h2 class="earlier-research-heading">Investigaciones anteriores</h2>
-  <div class="research-methods-compact earlier-research">
-    <article id="substance-use-impulsivity-and-mindfulness-meditation">
+  </div></section>
+ <section class="apd-section"><div class="apd-section-head"><h2>Investigaciones anteriores</h2></div><div class="apd-earlier"><article id="substance-use-impulsivity-and-mindfulness-meditation" class="apd-earlier-item">
       <h3>Consumo de sustancias, impulsividad y mindfulness</h3>
       <p class="research-project-meta">NEPSIS · Universidade Federal de São Paulo</p>
       <p>Prevención de recaídas basada en mindfulness e impulsividad en personas en tratamiento por trastornos por consumo de sustancias.</p>
     </article>
-    <article id="social-exclusion-and-affective-responses">
+    <article id="social-exclusion-and-affective-responses" class="apd-earlier-item">
       <h3>Exclusión social y respuestas afectivas</h3>
       <p class="research-project-meta">Universidade Presbiteriana Mackenzie</p>
       <p>Investigación experimental sobre ostracismo, amenaza social y respuestas afectivas y autorregulatorias.</p>
     </article>
-  </div>
-  <p class="research-projects-end"><a href="publications-es.html">Ver publicaciones →</a></p>
-</section>
+  </div></section>
+ <div class="apd-inline-links"><a class="apd-button" href="publications-es.html">Ver publicaciones →</a></div>
+ </section>
 ```

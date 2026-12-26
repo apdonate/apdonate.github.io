@@ -68,12 +68,16 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
+<link rel="alternate" hreflang="en" href="https://anapdonate.com/publications.html">
+<link rel="alternate" hreflang="pt-BR" href="https://anapdonate.com/publications-pt.html">
+<link rel="alternate" hreflang="es" href="https://anapdonate.com/publications-es.html">
+<link rel="alternate" hreflang="x-default" href="https://anapdonate.com/publications.html">
 
 
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed fullcontent">
+<body class="nav-fixed">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -136,12 +140,12 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -155,7 +159,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page">
 
     
   
@@ -167,10 +171,12 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p class="publications-intro">
-My research outputs span affect, emotion regulation, substance use, intensive longitudinal methods, and clinical psychological science. For my latest publications, see my <a href="https://scholar.google.com/citations?user=MC3Dc6UAAAAJ&amp;hl=en">Google Scholar profile</a>.
-</p>
-<section id="peer-reviewed-articles" class="level2 full-publication-section">
+<section class="apd-page apd-publications">
+ <header class="apd-page-lead"><h1>Publications</h1><p class="apd-deck">My research outputs span affect, emotion regulation, substance use, intensive longitudinal methods, and clinical psychological science. For my latest publications, see my <a href="https://scholar.google.com/citations?user=MC3Dc6UAAAAJ&amp;hl=en">Google Scholar profile</a>.</p></header>
+ <nav class="apd-publication-nav" aria-label="Publications"><a href="#articles">Peer-reviewed articles</a><a href="#preprints">Preprints and protocols</a><a href="#theses">Theses and dissertations</a><a href="#chapters">Book chapters</a><a href="https://orcid.org/0000-0003-3048-3042">ORCID ↗</a></nav></section>
+<div class="apd-publication-body">
+<div id="articles" class="full-publication-section">
+<section id="peer-reviewed-articles" class="level2">
 <h2 class="anchored" data-anchor-id="peer-reviewed-articles">Peer-reviewed articles</h2>
 <div class="full-publication-list">
 <div class="full-publication-row">
@@ -263,7 +269,9 @@ My research outputs span affect, emotion regulation, substance use, intensive lo
 </div>
 </div>
 </section>
-<section id="preprints-and-protocols" class="level2 full-publication-section">
+</div>
+<div id="preprints" class="full-publication-section">
+<section id="preprints-and-protocols" class="level2">
 <h2 class="anchored" data-anchor-id="preprints-and-protocols">Preprints and protocols</h2>
 <div class="full-publication-list">
 <div class="full-publication-row">
@@ -279,7 +287,9 @@ My research outputs span affect, emotion regulation, substance use, intensive lo
 </div>
 </div>
 </section>
-<section id="theses-and-dissertations" class="level2 full-publication-section">
+</div>
+<div id="theses" class="full-publication-section">
+<section id="theses-and-dissertations" class="level2">
 <h2 class="anchored" data-anchor-id="theses-and-dissertations">Theses and dissertations</h2>
 <div class="full-publication-list">
 <div class="full-publication-row">
@@ -295,7 +305,9 @@ My research outputs span affect, emotion regulation, substance use, intensive lo
 </div>
 </div>
 </section>
-<section id="book-chapters" class="level2 full-publication-section">
+</div>
+<div id="chapters" class="full-publication-section">
+<section id="book-chapters" class="level2">
 <h2 class="anchored" data-anchor-id="book-chapters">Book chapters</h2>
 <div class="full-publication-list">
 <div class="full-publication-row">
@@ -311,6 +323,8 @@ My research outputs span affect, emotion regulation, substance use, intensive lo
 </div>
 </div>
 </section>
+</div>
+</div>
 
 
 
@@ -365,7 +379,7 @@ My research outputs span affect, emotion regulation, substance use, intensive lo
       if (code===lang) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
       // Preserve stable deep links to research projects across languages.
       a.addEventListener('click', () => {
-        if (/^#(?:projects|daily-life-and-schizophrenia|challenge-avatar-therapy|cannabis-use-in-daily-life|substance-use-impulsivity-and-mindfulness-meditation|social-exclusion-and-affective-responses)$/.test(location.hash)) a.href=href+location.hash;
+        if (/^#(?:projects|daily-life-processes|methodological-expertise|intervention-outcomes|articles|preprints|theses|chapters|daily-life-and-schizophrenia|challenge-avatar-therapy|cannabis-use-in-daily-life|substance-use-impulsivity-and-mindfulness-meditation|social-exclusion-and-affective-responses)$/.test(location.hash)) a.href=href+location.hash;
       });
     } else {
       let dest;

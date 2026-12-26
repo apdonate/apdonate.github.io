@@ -1,81 +1,109 @@
 ---
 lang: pt-BR
-title: "Sobre mim"
-description: "Ana Donate — psicóloga clínica, pesquisadora de pós-doutorado e educadora"
+title: Sobre mim
+description: Ana Donate — psicóloga clínica, pesquisadora de pós-doutorado e educadora
 format:
   html:
     allow-html: true
+page-layout: full
+title-block: false
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://anapdonate.com/about.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://anapdonate.com/about-pt.html">
+    <link rel="alternate" hreflang="es" href="https://anapdonate.com/about-es.html">
+    <link rel="alternate" hreflang="x-default" href="https://anapdonate.com/about.html">
+    <style>
+    /* About uses the same full-width Quarto container as Research and Publications. */
+    .apd-about-v24, .apd-about-v24 * { box-sizing: border-box; min-width: 0; }
+    .apd-about-v24 { width: 100%; max-width: none; margin: 0 0 2.5rem; }
+    .apd-about-v24 .apd-about-header .apd-button { margin-top: 1.15rem; }
+    .apd-about-v24 .apd-about-block { display: grid; grid-template-columns: minmax(0,.88fr) minmax(0,1.3fr); gap: 1rem 2rem; align-items: start; border-top: 1px solid rgba(21,21,23,.32); padding-top: 1.2rem; margin: 0 0 2.1rem; }
+    .apd-about-v24 .apd-about-block h2 { font-size: clamp(1.45rem,2.4vw,1.9rem); line-height: 1.16; margin: 0; letter-spacing: -.025em; max-width: none; }
+    .apd-about-v24 .apd-about-copy { min-width: 0; }
+    .apd-about-v24 .apd-about-copy p { font-size: 1rem; line-height: 1.58; max-width: 78ch; margin: 0 0 .85rem; }
+    .apd-about-v24 .apd-about-copy p:last-child { margin-bottom: 0; }
+    .apd-about-v24 .apd-about-training { grid-column: 1 / -1; }
+    .apd-about-v24 .apd-about-education-row { display: grid; grid-template-columns: minmax(0,.88fr) minmax(0,1.3fr); align-items: start; gap: .45rem 2rem; padding: 1rem 0 1rem .85rem; border-bottom: 1px solid rgba(21,21,23,.17); border-left: 3px solid var(--apd-blue,#2f1aca); margin: 0; }
+    .apd-about-v24 .apd-about-education-row:nth-child(1) { border-left-color: var(--apd-red,#bb2531); }
+    .apd-about-v24 .apd-about-education-row:nth-child(2) { border-left-color: var(--apd-pink,#ff14c2); }
+    .apd-about-v24 .apd-about-education-row:nth-child(3) { border-left-color: var(--apd-blue,#2f1aca); }
+    .apd-about-v24 .apd-about-education-row:last-child { border-bottom: none; }
+    .apd-about-v24 .apd-about-education-meta { color: var(--apd-blue,#2f1aca); font-weight: 750; font-size: .88rem; line-height: 1.42; margin: .2rem 0 0; overflow-wrap: break-word; }
+    .apd-about-v24 .apd-about-education-copy h3 { font-size: 1.25rem; line-height: 1.23; letter-spacing: -.01em; margin: 0 0 .4rem; overflow-wrap: break-word; }
+    .apd-about-v24 .apd-about-education-copy p { font-size: 1rem; line-height: 1.5; margin: 0; max-width: 78ch; }
+    .apd-about-v24 .apd-about-copy .apd-about-principle { border-left: 4px solid var(--apd-pink,#ff14c2); padding: .65rem 0 .65rem 1rem; margin: 1.15rem 0 0; font-family: var(--apd-serif,Georgia,serif); font-size: clamp(1.15rem,1.8vw,1.35rem); line-height: 1.42; color: var(--apd-black,#151517); }
+    .apd-about-v24 .apd-about-links { border-top: 1px solid rgba(21,21,23,.32); padding-top: 1rem; display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; }
+    .apd-about-v24 .apd-about-links a { font-weight: 700; }
+    @media (max-width: 700px) {
+      .apd-about-v24 .apd-about-block, .apd-about-v24 .apd-about-education-row { grid-template-columns: minmax(0,1fr); gap: .55rem; }
+      .apd-about-v24 .apd-about-block { padding-top: 1rem; margin-bottom: 1.5rem; }
+    }
+    </style>
 ---
 
 ```{=html}
-<div class="about-hero">
-  <div class="about-hero-main">
-    <p class="about-kicker">Psicóloga clínica · Pesquisadora · Educadora</p>
-    <p class="about-lead">De São Paulo a Copenhague.</p>
-    <p class="about-introduction">Sou psicóloga clínica brasileira e pesquisadora de pós-doutorado no grupo VIRTU, Psychiatric Center Copenhagen. Minha trajetória profissional conecta prática clínica, pesquisa científica, ensino e aplicação do conhecimento científico em diferentes contextos culturais e institucionais.</p>
-    <nav class="about-hero-cv" aria-label="Currículo">
-      <a class="about-action-secondary" href="files/Ana_Donate_CV_2026.pdf">Baixar currículo completo · PDF →</a>
-    </nav>
-  </div>
-  <div class="about-question">
-    <p class="about-question-label">Uma pergunta que orientou meu trabalho</p>
-    <p>Por que as pessoas muitas vezes compreendem o que precisam mudar, mas têm dificuldade de mudar o que acontece na vida cotidiana?</p>
-  </div>
-</div>
-
-<section class="about-origin">
-  <div class="about-origin-marker" aria-hidden="true"><i></i></div>
-  <div class="about-origin-copy">
-    <h2>Da prática clínica à pesquisa</h2>
-    <p>Minha formação clínica e meu trabalho com adultos me ensinaram que as dificuldades psicológicas raramente ocorrem de forma isolada. Em vez de se encaixarem perfeitamente em categorias, frequentemente envolvem processos emocionais, comportamentais e contextuais interligados.</p>
-    <p>Concluí formação de pós-graduação em terapia cognitivo-comportamental e tenho trabalhado com intervenções psicológicas individualizadas e informadas por evidências. Essa experiência clínica continua orientando as perguntas que investigo.</p>
-  </div>
-</section>
-
-<section class="about-development">
-  <header class="about-section-heading">
-    <h2>Formação acadêmica</h2>
+<div class="apd-page apd-about-v24">
+  <header class="apd-page-lead apd-about-header">
+    <p class="apd-page-label">Sobre mim</p>
+    <h1>De São Paulo a Copenhague.</h1>
+    <p class="apd-deck">Sou psicóloga clínica brasileira, especialista em terapia cognitivo-comportamental (TCC) e pesquisadora de pós-doutorado no grupo VIRTU, Psychiatric Center Copenhagen. Minha trajetória profissional conecta prática clínica, pesquisa científica, ensino e aplicação do conhecimento científico em diferentes contextos culturais e institucionais.</p>
+    <a class="apd-button" href="files/Ana_Donate_CV_2026.pdf">Baixar currículo completo · PDF →</a>
   </header>
-  <div class="about-development-grid">
-    <article class="about-development-item about-development-blue">
-      <p class="about-development-place">2010–2015 · Psicologia</p>
-      <h3>Universidade Presbiteriana Mackenzie</h3>
-      <p>Graduação em Psicologia, Brasil. Pesquisas iniciais em neurociência social e cognitiva.</p>
-    </article>
-    <article class="about-development-item about-development-pink">
-      <p class="about-development-place">2019–2021 · Mestrado em Psicobiologia</p>
-      <h3>Universidade Federal de São Paulo</h3>
-      <p>Pesquisa clínica sobre uso de substâncias, impulsividade e prevenção de recaídas baseada em mindfulness.</p>
-    </article>
-    <article class="about-development-item about-development-red">
-      <p class="about-development-place">2023–2026 · PhD</p>
-      <h3>Aarhus University</h3>
-      <p>Psicologia e Ciências do Comportamento. Pesquisa de doutorado no Centre for Alcohol and Drug Research, com estágio de pesquisa na Erasmus University Rotterdam (2024–2025).</p>
-    </article>
-  </div>
-</section>
 
-<section class="about-premise">
-  <p class="about-premise-label">Um princípio que conecta meu trabalho</p>
-  <p class="about-premise-text">A Psicologia deve ser metodologicamente responsável, clinicamente útil e atenta aos contextos em que as pessoas vivem.</p>
-</section>
+  <section class="apd-about-block">
+    <h2>Da prática clínica à pesquisa</h2>
+    <div class="apd-about-copy">
+      <p>Minha formação clínica e meu trabalho com adultos me ensinaram que as dificuldades psicológicas raramente ocorrem de forma isolada. Em vez de se encaixarem perfeitamente em categorias, frequentemente envolvem processos emocionais, comportamentais e contextuais interligados.</p>
+<p>Na prática clínica, tenho trabalhado com intervenções psicológicas individualizadas e informadas por evidências. Essa experiência continua orientando uma questão central do meu trabalho: por que saber o que precisamos mudar nem sempre é suficiente para que a mudança aconteça na vida cotidiana?</p>
+    </div>
+  </section>
 
-<div class="about-approach">
-  <div class="about-approach-main">
+  <section class="apd-about-block">
+    <h2>Formação acadêmica</h2>
+    <div class="apd-about-training">
+      <div class="apd-about-education-row">
+      <p class="apd-about-education-meta">2023–2026 · PhD</p>
+      <div class="apd-about-education-copy">
+        <h3>Aarhus University</h3>
+        <p>Psicologia e Ciências do Comportamento. Pesquisa de doutorado no Centre for Alcohol and Drug Research, com estágio de pesquisa na Erasmus University Rotterdam (2024–2025).</p>
+      </div>
+    </div>
+<div class="apd-about-education-row">
+      <p class="apd-about-education-meta">2019–2021 · Mestrado em Psicobiologia</p>
+      <div class="apd-about-education-copy">
+        <h3>Universidade Federal de São Paulo</h3>
+        <p>Pesquisa clínica sobre uso de substâncias, impulsividade e prevenção de recaídas baseada em mindfulness.</p>
+      </div>
+    </div>
+<div class="apd-about-education-row">
+      <p class="apd-about-education-meta">2015–2016 · Especialização em TCC</p>
+      <div class="apd-about-education-copy">
+        <h3>CTC Veda / Brazil</h3>
+        <p>Especialização em terapia cognitivo-comportamental (TCC). Monografia sobre meditação mindfulness e processos de manutenção dos transtornos de ansiedade.</p>
+      </div>
+    </div>
+<div class="apd-about-education-row">
+      <p class="apd-about-education-meta">2010–2015 · Psicologia</p>
+      <div class="apd-about-education-copy">
+        <h3>Universidade Presbiteriana Mackenzie</h3>
+        <p>Graduação em Psicologia, Brasil. Pesquisas iniciais em neurociência social e cognitiva.</p>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="apd-about-block">
     <h2>Ensino, atuação acadêmica e sociedade</h2>
-    <p>Tenho lecionado sobre intervenções psicológicas, uso de substâncias, métodos de pesquisa e estatística em diferentes níveis de formação acadêmica e profissional no Brasil e na Dinamarca.</p>
-    <p>Minha atuação acadêmica inclui mentoria de pesquisadores em início de carreira e contribuições a iniciativas de prevenção do uso de substâncias informadas por evidências, por meio do CRIA CIÊNCIA, no Brasil. Valorizo pesquisas que possam subsidiar políticas públicas, formação profissional e práticas em saúde mental, sem perder de vista os contextos sociais e culturais.</p>
-  </div>
-  <div class="about-measurement">
-    <p class="about-measurement-label">Além do currículo formal</p>
-    <p>Tenho interesse em tornar os métodos científicos mais acessíveis e criar espaço para conversas sobre incerteza, formação e as realidades da vida acadêmica.</p>
-    <a href="between-papers-pt.html">&amp; between papers →</a>
-  </div>
-</div>
+    <div class="apd-about-copy">
+      <p>Tenho lecionado sobre intervenções psicológicas, uso de substâncias, métodos de pesquisa e estatística em diferentes níveis de formação acadêmica e profissional no Brasil e na Dinamarca.</p>
+<p>Minha atuação acadêmica inclui mentoria de pesquisadores em início de carreira e contribuições a iniciativas de prevenção do uso de substâncias informadas por evidências, por meio do CRIA CIÊNCIA, no Brasil. Valorizo pesquisas que possam subsidiar políticas públicas, formação profissional e práticas em saúde mental, sem perder de vista os contextos sociais e culturais.</p>
+<p class="apd-about-principle">A Psicologia deve ser metodologicamente responsável, clinicamente útil e atenta aos contextos em que as pessoas vivem.</p>
+    </div>
+  </section>
 
-<nav class="about-actions" aria-label="Saiba mais">
-  <a class="about-action-primary" href="files/Ana_Donate_CV_2026.pdf">Baixar currículo · PDF →</a>
-  <a class="about-action-secondary" href="research-pt.html">Conheça minhas pesquisas →</a>
-  <a class="about-action-text" href="contact-pt.html">Contato →</a>
+  <nav class="apd-about-links" aria-label="Saiba mais"><a class="apd-text-link" href="research-pt.html">Conheça minhas pesquisas →</a>
+  <a class="apd-text-link" href="contact-pt.html">Contato →</a>
 </nav>
+</div>
 ```
